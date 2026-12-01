@@ -65,7 +65,7 @@
   "mf:assumedTestBase": {
     "@id": "./"
   },
-  "http://purl.org/dc/terms/licence": {
+  "http://purl.org/dc/terms/license": {
     "@id": "https://www.w3.org/Consortium/Legal/2008/03-bsd-license"
   },
   "http://purl.org/dc/terms/creator": {
@@ -205,6 +205,12 @@
       "action": "nquads12-bad-reified-syntax-4.nq"
     },
     {
+      "@id": "../syntax#nquads12-bad-iri-1",
+      "@type": "rdft:TestNQuadsNegativeSyntax",
+      "name": "N-Quads - Bad - invalid IRI",
+      "action": "nquads12-bad-iri-1.nq"
+    },
+    {
       "@id": "../syntax#nquads12-bnode-bad-annotated-syntax-1",
       "@type": "rdft:TestNQuadsNegativeSyntax",
       "name": "N-Quads-12 - Bad - annotated triple, blank node subject",
@@ -239,6 +245,24 @@
       "@type": "rdft:TestNQuadsNegativeSyntax",
       "name": "N-Quads literal- Bad - upper case LTR",
       "action": "nquads-langdir-bad-2.nq"
+    },
+    {
+      "@id": "../syntax#nquads-langdir-bad-3",
+      "@type": "rdft:TestNQuadsNegativeSyntax",
+      "name": "N-Quads - Bad - literal with missing language tag",
+      "action": "nquads-langdir-bad-3.nq"
+    },
+    {
+      "@id": "../syntax#nquads-langdir-bad-4",
+      "@type": "rdft:TestNQuadsNegativeSyntax",
+      "name": "N-Quads - Bad - literal with bad language tag",
+      "action": "nquads-langdir-bad-4.nq"
+    },
+    {
+      "@id": "../syntax#nquads-langdir-bad-5",
+      "@type": "rdft:TestNQuadsNegativeSyntax",
+      "name": "N-Quads - Bad - literal with missing language tag and direction",
+      "action": "nquads-langdir-bad-5.nq"
     }
   ]
 }

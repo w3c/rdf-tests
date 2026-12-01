@@ -65,12 +65,15 @@
   "mf:assumedTestBase": {
     "@id": "./"
   },
-  "http://purl.org/dc/terms/licence": {
+  "rdfs:seeAlso": {
+    "@id": "../../../../"
+  },
+  "http://purl.org/dc/terms/license": {
     "@id": "https://www.w3.org/Consortium/Legal/2008/03-bsd-license"
   },
   "http://purl.org/dc/terms/creator": {
     "http://xmlns.com/foaf/0.1/homepage": {
-      "@id": "../../../../../rdf12-wg/"
+      "@id": "../../../../../rdf-star-wg/"
     },
     "http://xmlns.com/foaf/0.1/name": "W3C RDF & SPARQL Working Group"
   },
@@ -338,6 +341,24 @@
       "@type": "rdft:TestTurtleNegativeSyntax",
       "name": "N-Triples 1.2 as Turtle 1.2 - upper case LTR",
       "action": "nt-ttl12-langdir-bad-2.ttl"
+    },
+    {
+      "@id": "../syntax#nt-ttl12-langdir-bad-3",
+      "@type": "rdft:TestTurtleNegativeSyntax",
+      "name": "Turtle 1.2 - Bad - literal with missing language tag",
+      "action": "nt-ttl12-langdir-bad-3.ttl"
+    },
+    {
+      "@id": "../syntax#nt-ttl12-langdir-bad-4",
+      "@type": "rdft:TestTurtleNegativeSyntax",
+      "name": "Turtle 1.2 - Bad - literal with bad language tag",
+      "action": "nt-ttl12-langdir-bad-4.ttl"
+    },
+    {
+      "@id": "../syntax#nt-ttl12-langdir-bad-5",
+      "@type": "rdft:TestTurtleNegativeSyntax",
+      "name": "Turtle 1.2 - Bad - literal with missing language tag and direction",
+      "action": "nt-ttl12-langdir-bad-5.ttl"
     },
     {
       "@id": "../syntax#nt-ttl12-bad-01",

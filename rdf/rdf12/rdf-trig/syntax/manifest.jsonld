@@ -68,7 +68,7 @@
   "rdfs:seeAlso": {
     "@id": "../../../../"
   },
-  "http://purl.org/dc/terms/licence": {
+  "http://purl.org/dc/terms/license": {
     "@id": "https://www.w3.org/Consortium/Legal/2008/03-bsd-license"
   },
   "http://purl.org/dc/terms/creator": {
@@ -287,6 +287,24 @@
       "@type": "rdft:TestTrigNegativeSyntax",
       "name": "upper case LTR",
       "action": "trig12-base-bad-2.trig"
+    },
+    {
+      "@id": "../syntax#trig12-base-bad-3",
+      "@type": "rdft:TestTrigNegativeSyntax",
+      "name": "TriG 1.2 - Bad - literal with missing language tag",
+      "action": "trig12-base-bad-3.trig"
+    },
+    {
+      "@id": "../syntax#trig12-base-bad-4",
+      "@type": "rdft:TestTrigNegativeSyntax",
+      "name": "TriG 1.2 - Bad - literal with bad language tag",
+      "action": "trig12-base-bad-4.trig"
+    },
+    {
+      "@id": "../syntax#trig12-base-bad-5",
+      "@type": "rdft:TestTrigNegativeSyntax",
+      "name": "TriG 1.2 - Bad - literal with missing language tag and direction",
+      "action": "trig12-base-bad-5.trig"
     }
   ]
 }
