@@ -21,7 +21,7 @@ REPORT_TEMPLATE = 'report-template.haml'
 # A reports directory holds EARL reports and their rollup, not test manifests,
 # so nothing in one gets an HTML/JSON-LD rendering.
 MANIFESTS = Dir.glob("**/manifest*.ttl").
-  reject {|f| f.include?('-az') || f.split('/').include?('reports') || f.include?('-all.ttl')}
+  reject {|f| f.include?('-az') || f.split('/').include?('reports') || f == 'sparql/manifest-all.ttl'}
 
 SPECS = {
   "rdf-concepts/spec/index.html"  => "FIXME",
@@ -199,6 +199,7 @@ MANIFESTS.each do |ttl|
             man: man,
             haml_indent: true,
             ttl: ttl.split('/').last,
+            show_all_tests: ttl == 'sparql/sparql11/manifest.ttl',
             test_map: JSON.parse(File.read('test-map.json')).fetch(html, {})
           )
         beautified = HtmlBeautifier.beautify(rendered) + "\n"
@@ -207,6 +208,8 @@ MANIFESTS.each do |ttl|
     end
   end
 end
+
+file 'sparql/sparql11/index.html' => ['sparql/sparql11/index-all.html']
 
 MF_INCLUDE = RDF::URI("http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#include")
 
