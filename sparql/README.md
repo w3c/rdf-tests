@@ -222,6 +222,7 @@ Due to the lossy nature of the CSV format, the single expected result could matc
 | `<http://example.org/s2>` | `<http://example.org/p2>` | `"2.2"` |
 | `<http://example.org/s2>` | `<http://example.org/p2>` | `"2.2"^^xsd:string` |
 | `<http://example.org/s2>` | `<http://example.org/p2>` | `"2.2"^^xsd:decimal` |
+| `<http://example.org/s2>` | `"http://example.org/p2"` | `"2.2"` |
 
 ## Entailment Evaluation Tests
 
