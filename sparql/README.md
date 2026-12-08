@@ -112,7 +112,7 @@ All examples below use these prefix bindings (specified in [turtle](https://www.
 ## Manifest Structure
 
 A manifest lists its tests using `mf:entries`, the object of which is an RDF Collection.
-Overall manifests have an `mf:include`, the object of which is an RDF Collection of other manifests.
+Manifests may have an `mf:include`, the object of which is an RDF Collection of other manifests.
 An included manifest may itself include further manifests.
 An abbreviated example definition from [sparql11/manifest.ttl](sparql11/manifest.ttl) is:
 
