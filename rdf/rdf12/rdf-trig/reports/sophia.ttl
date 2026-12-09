@@ -1,0 +1,676 @@
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX s: <http://schema.org/>
+PREFIX dc: <http://purl.org/dc/terms/>
+PREFIX doap: <http://usefulinc.com/ns/doap#>
+PREFIX earl: <http://www.w3.org/ns/earl#>
+
+<https://champin.net/software/#sophia> a doap:Project, earl:TestSubject, earl:Software ;
+  doap:name "Sophia" ;
+  doap:release [
+    doap:name     "Sophia v0.10.0";
+    doap:revision "0.10.0" ;
+    doap:created  "2026-05-19"^^xsd:date;
+  ] ;
+  doap:developer     <https://champin.net/#pa> ;
+  doap:homepage      <https://pchampin.github.io/sophia_rs/> ;
+  doap:description   "A Rust toolkit for RDF and Linked Data."@en ;
+  doap:programming-language "Rust" ;
+.
+
+<https://champin.net/#pa> a foaf:Person, earl:Assertor;
+  foaf:name "Pierre-Antoine Champin";
+  foaf:homepage <https://champin.net/> ;
+.
+
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX doap: <http://usefulinc.com/ns/doap#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX earl: <https://www.w3.org/ns/earl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.863722014+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - subject reification";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-01>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.864138436+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - object reification";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-02>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.864485650+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - subject reification with identifier";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-03>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.864801483+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - object reification with identifier";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-04>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.865170258+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - subject reification with bnode identifier";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-05>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.865522229+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - object reification with bnode identifier";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-06>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.865874239+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - subject reification with empty identifier";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-07>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.866212556+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - object reification with empty identifier";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-08>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.866725617+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - blank node label";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.867479737+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - blank node labels";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.867895966+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation form";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-01>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.869494002+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation example";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-02>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.870393508+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation - predicate and object lists";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-03>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.871044218+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation - nested";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-04>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.871495304+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation object list";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-05>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.871853783+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation with identifier";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-06>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.872417715+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Different annotations have different default identifiers";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-07>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.872771776+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation form with explicit identifier";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-08>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.873193105+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation form with multiple reifiers";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-09>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.873726700+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation form with multiple annotation blocks";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-10>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.874195415+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation form with annotation block followed by reifier";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-11>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.874634927+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation form with alternating reifiers and annotation blocks";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-12>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.874918548+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation form with IRI reifier";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-13>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.875439178+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation with reified triples";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-01>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.876035800+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation on triple with reified triple subject";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-02>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.876636241+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation on triple with reified triple object";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-03>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.877138057+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - subject reified triple";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.877330868+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - object reified triple";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.877638870+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - triple term object";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-3>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.877832174+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - reified triple outside triple";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-4>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.878002697+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - reified triple inside blankNodePropertyList";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.878201206+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - reified triple inside collection";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.878356533+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - reified triple with IRI identifier";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-3>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.878519198+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - reified triple with blank node identifier";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-4>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.878731181+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - nested quoted triple, subject position";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.878946885+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - nested quoted triple, object position";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.879298376+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - compound forms";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-compound-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.879490457+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - blank node subject";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.879646367+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - blank node object";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.879811470+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - blank node";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-3>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.879958375+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - bad - reified triple as predicate";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.880095250+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - bad - literal in subject position of reified triple";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.880221954+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - bad - blank node  as predicate in reified triple";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-3>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.880356130+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - bad - incomplete reified triple";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-4>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.880498528+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - bad - over-long reified triple";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-5>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.880649049+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - bad - reified with list object";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-6>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.880774989+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - bad - compound blank node expression";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-7>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.880921771+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation form";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.881150133+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation example";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.881313558+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation predicateObjecetList";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-3>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.881464712+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Annotation followed by predicate/object";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-4>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.881599410+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Reifier without annotation block";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-5>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.881735434+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Empty reifier without annotation block";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-6>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.881888225+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Reifier with annotation block";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-7>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.882031138+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Empty reifier with annotation block";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-8>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.882173741+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - bad - empty annotation";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.882324213+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - bad - triple as annotation";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.882496679+00:00"^^xsd:datetime;
+      dct:title "base direction ltr";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.882637115+00:00"^^xsd:datetime;
+      dct:title "base direction ltr";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.882786785+00:00"^^xsd:datetime;
+      dct:title "undefined base direction";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.882926925+00:00"^^xsd:datetime;
+      dct:title "upper case LTR";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.883227117+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Bad - literal with missing language tag";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.883407947+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Bad - literal with bad language tag";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:46.883575687+00:00"^^xsd:datetime;
+      dct:title "TriG 1.2 - Bad - literal with missing language tag and direction";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5>.
+
+<>
+  dct:issued "2026-12-09T16:57:46.883652888+00:00"^^xsd:datetime;
+  foaf:maker <https://champin.net/#pa>;
+  foaf:primaryTopic <https://champin.net/software/#sophia-v0.10.0>.

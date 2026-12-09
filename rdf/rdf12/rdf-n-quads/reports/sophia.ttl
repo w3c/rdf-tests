@@ -1,0 +1,756 @@
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX s: <http://schema.org/>
+PREFIX dc: <http://purl.org/dc/terms/>
+PREFIX doap: <http://usefulinc.com/ns/doap#>
+PREFIX earl: <http://www.w3.org/ns/earl#>
+
+<https://champin.net/software/#sophia> a doap:Project, earl:TestSubject, earl:Software ;
+  doap:name "Sophia" ;
+  doap:release [
+    doap:name     "Sophia v0.10.0";
+    doap:revision "0.10.0" ;
+    doap:created  "2026-05-19"^^xsd:date;
+  ] ;
+  doap:developer     <https://champin.net/#pa> ;
+  doap:homepage      <https://pchampin.github.io/sophia_rs/> ;
+  doap:description   "A Rust toolkit for RDF and Linked Data."@en ;
+  doap:programming-language "Rust" ;
+.
+
+<https://champin.net/#pa> a foaf:Person, earl:Assertor;
+  foaf:name "Pierre-Antoine Champin";
+  foaf:homepage <https://champin.net/> ;
+.
+
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX doap: <http://usefulinc.com/ns/doap#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX earl: <https://www.w3.org/ns/earl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.399103158+00:00"^^xsd:datetime;
+      dct:title "C14N comment_following_triple";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#comment_following_triple>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.399202917+00:00"^^xsd:datetime;
+      dct:title "C14N extra_whitespace-01";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-01>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.399699194+00:00"^^xsd:datetime;
+      dct:title "C14N extra_whitespace-02";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-02>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.399818774+00:00"^^xsd:datetime;
+      dct:title "C14N extra_whitespace-03";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-03>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.400522019+00:00"^^xsd:datetime;
+      dct:title "C14N extra_whitespace-04";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-04>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.400644357+00:00"^^xsd:datetime;
+      dct:title "C14N langtagged_string";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#langtagged_string>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.400782874+00:00"^^xsd:datetime;
+      dct:title "C14N literal with base direction ltr";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#dirlangtagged_string>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.400937026+00:00"^^xsd:datetime;
+      dct:title "C14N literal_all_controls";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_all_controls>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.401047361+00:00"^^xsd:datetime;
+      dct:title "C14N literal_all_punctuation";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_all_punctuation>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.401154582+00:00"^^xsd:datetime;
+      dct:title "C14N literal_ascii_boundaries";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_ascii_boundaries>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.401259247+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_2_dquotes";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_2_dquotes>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.401356448+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_2_squotes";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_2_squotes>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.401453319+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_BACKSPACE";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_BACKSPACE>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.401553823+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_CARRIAGE_RETURN";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_CARRIAGE_RETURN>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.401652016+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_CHARACTER_TABULATION";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_CHARACTER_TABULATION>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.401749223+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_dquote";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_dquote>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.401850215+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_FORM_FEED";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_FORM_FEED>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.401951141+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_LINE_FEED";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_LINE_FEED>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.402051503+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_numeric_escape4";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_numeric_escape4>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.402153623+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_numeric_escape8";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_numeric_escape8>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.402259518+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_REVERSE_SOLIDUS";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_REVERSE_SOLIDUS>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.402364307+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_REVERSE_SOLIDUS2";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_REVERSE_SOLIDUS2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.402461467+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_squote";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_squote>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.402559983+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_string_dt";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_string_dt>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.402667564+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_extra_whitespace";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_extra_whitespace>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.402778498+00:00"^^xsd:datetime;
+      dct:title "C14N literal_with_UTF8_boundaries";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_UTF8_boundaries>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.402878694+00:00"^^xsd:datetime;
+      dct:title "C14N minimal_whitespace-01";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#minimal_whitespace-01>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.402971971+00:00"^^xsd:datetime;
+      dct:title "C14N minimal_whitespace-02";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#minimal_whitespace-02>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.403069228+00:00"^^xsd:datetime;
+      dct:title "C14N triple-term-01";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-01>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.403940336+00:00"^^xsd:datetime;
+      dct:title "C14N triple-term-02";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-02>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.404051268+00:00"^^xsd:datetime;
+      dct:title "C14N triple-term-03";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-03>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.404156907+00:00"^^xsd:datetime;
+      dct:title "C14N triple-term-03";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-04>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.404241310+00:00"^^xsd:datetime;
+      dct:title "C14N nq-syntax-uri-01";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-01>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.404329020+00:00"^^xsd:datetime;
+      dct:title "C14N nq-syntax-uri-02";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-02>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.404415687+00:00"^^xsd:datetime;
+      dct:title "C14N nq-syntax-uri-03";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-03>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.404655651+00:00"^^xsd:datetime;
+      dct:title "C14N nq-syntax-uri-04";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-04>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.404748830+00:00"^^xsd:datetime;
+      dct:title "C14N nq-syntax-str-esc-01";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-01>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.404843933+00:00"^^xsd:datetime;
+      dct:title "C14N nq-syntax-str-esc-02";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-02>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.404933981+00:00"^^xsd:datetime;
+      dct:title "C14N nq-syntax-str-esc-03";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-03>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.405066619+00:00"^^xsd:datetime;
+      dct:title "C14N literal_needing_uchar_escaping-01";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_needing_uchar_escaping-01>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.405187996+00:00"^^xsd:datetime;
+      dct:title "C14N literal_needing_uchar_escaping-02";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_needing_uchar_escaping-02>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.405309054+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - object triple term";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-01>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.405388810+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - object triple term, no whitespace";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-02>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.405469476+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Nested, no whitespace";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-03>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.405548724+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Blank node subject";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.405654534+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Nested object term";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.405730830+00:00"^^xsd:datetime;
+      dct:title "N-Quads literal with base direction ltr";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.405809236+00:00"^^xsd:datetime;
+      dct:title "N-Quads literal with base direction rtl";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.405881064+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - reified triple as predicate";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-01>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.405950963+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - reified triple, literal subject";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-02>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406017588+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - reified triple, literal predicate";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-03>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406084190+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - reified triple, blank node predicate";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-04>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406151338+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - triple term as predicate";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-05>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406212319+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - triple term, literal subject";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-06>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406272638+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - triple term, literal predicate";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-07>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406332104+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - triple term, blank node predicate";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-08>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406396154+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - reified triple object";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-09>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406455219+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - triple term as subject";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-10>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406516597+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - subject reified triple";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406583968+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - object reified triple";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406649549+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - subject and object reified triples";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-3>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406716170+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - predicate reified triple";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-4>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406789242+00:00"^^xsd:datetime;
+      dct:title "N-Quads - Bad - invalid IRI";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-iri-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406861908+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - annotated triple, blank node subject";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.406933807+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - annotated triple, blank node object";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.407005984+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - annotated triple, nested subject term";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.407084332+00:00"^^xsd:datetime;
+      dct:title "N-Quads-12 - Bad - annotated triple, nested object term";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.407154115+00:00"^^xsd:datetime;
+      dct:title "N-Quads literal- Bad - undefined base direction";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-1>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.407226980+00:00"^^xsd:datetime;
+      dct:title "N-Quads literal- Bad - upper case LTR";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-2>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.407453760+00:00"^^xsd:datetime;
+      dct:title "N-Quads - Bad - literal with missing language tag";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-3>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.407573350+00:00"^^xsd:datetime;
+      dct:title "N-Quads - Bad - literal with bad language tag";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-4>.
+
+[] a <http://www.w3.org/ns/earl#Assertion>;
+  <http://www.w3.org/ns/earl#assertedBy> <https://champin.net/#pa>;
+  <http://www.w3.org/ns/earl#mode> <http://www.w3.org/ns/earl#automatic>;
+  <http://www.w3.org/ns/earl#result> [ a <http://www.w3.org/ns/earl#TestResult>;
+      dct:date "2026-12-09T16:57:45.407674970+00:00"^^xsd:datetime;
+      dct:title "N-Quads - Bad - literal with missing language tag and direction";
+      <http://www.w3.org/ns/earl#outcome> <http://www.w3.org/ns/earl#passed>];
+  <http://www.w3.org/ns/earl#subject> <https://champin.net/software/#sophia-v0.10.0>;
+  <http://www.w3.org/ns/earl#test> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-5>.
+
+<>
+  dct:issued "2026-12-09T16:57:45.407742054+00:00"^^xsd:datetime;
+  foaf:maker <https://champin.net/#pa>;
+  foaf:primaryTopic <https://champin.net/software/#sophia-v0.10.0>.
