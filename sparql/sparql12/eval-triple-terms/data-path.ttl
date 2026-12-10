@@ -1,0 +1,8 @@
+PREFIX : <http://example/>
+
+:a :p :b .
+:b :p <<( :c :p :d )>> .
+:c :p :e .
+
+<< :c :p :d ~ :r >> :q :f .
+:f :q :g .
