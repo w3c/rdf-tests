@@ -5,8 +5,10 @@
     <link href='earl.jsonld' rel='alternate' />
     <link href='https://www.w3.org/StyleSheets/TR/base' rel='stylesheet' />
     <link href='attean-rdf12-ntriples.ttl' rel='related' />
+    <link href='eyemind-rdf12-n-triples.ttl' rel='related' />
     <link href='n3-js-ntriples.ttl' rel='related' />
     <link href='rdf12conv-n-triples-earl.ttl' rel='related' />
+    <link href='sophia.ttl' rel='related' />
     <title>
       RDF 1.2 Conformance
     </title>
@@ -91,8 +93,8 @@
         EARL results from the RDF 1.2 Test Suites
       </h2>
       <h2 id='w3c-document-28-october-2015'>
-        <time class='dt-published' datetime='2026-12-16' property='dc:issued'>
-          16 December 2026
+        <time class='dt-published' datetime='2026-12-17' property='dc:issued'>
+          17 December 2026
         </time>
       </h2>
       <dl>
@@ -209,13 +211,27 @@
             </li>
             <li class='tocline'>
               <span class='secno'>A.2</span>
+              <a class='tocxref' href='#subj_Sophia_Rust'>
+                Sophia
+                (Rust)
+              </a>
+            </li>
+            <li class='tocline'>
+              <span class='secno'>A.3</span>
+              <a class='tocxref' href='#subj_eyemind_0_9_40_JavaScript'>
+                eyemind 0.9.40
+                (JavaScript)
+              </a>
+            </li>
+            <li class='tocline'>
+              <span class='secno'>A.4</span>
               <a class='tocxref' href='#subj_rdf12conv_Python'>
                 rdf12conv
                 (Python)
               </a>
             </li>
             <li class='tocline'>
-              <span class='secno'>A.3</span>
+              <span class='secno'>A.5</span>
               <a class='tocxref' href='#subj_n3_JavaScript'>
                 n3
                 (JavaScript)
@@ -323,6 +339,13 @@
               Test
             </th>
             <th>
+              <a href='#subj_Sophia_Rust'>
+                Sophia
+                <br />
+                (Rust)
+              </a>
+            </th>
+            <th>
               <a href='#subj_rdf12conv_Python'>
                 rdf12conv
                 <br />
@@ -337,10 +360,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#extra_whitespace-01'>Test extra_whitespace-01: C14N extra_whitespace-01</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -353,10 +382,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#extra_whitespace-03'>Test extra_whitespace-03: C14N extra_whitespace-03</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -369,10 +404,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#langtagged_string'>Test langtagged_string: C14N langtagged_string</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -385,10 +426,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#literal_all_controls'>Test literal_all_controls: C14N literal_all_controls</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -401,10 +448,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#literal_ascii_boundaries'>Test literal_ascii_boundaries: C14N literal_ascii_boundaries</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -417,10 +470,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#literal_with_2_squotes'>Test literal_with_2_squotes: C14N literal_with_2_squotes</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -433,10 +492,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#literal_with_CARRIAGE_RETURN'>Test literal_with_CARRIAGE_RETURN: C14N literal_with_CARRIAGE_RETURN</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -449,10 +514,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#literal_with_dquote'>Test literal_with_dquote: C14N literal_with_dquote</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -465,10 +536,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#literal_with_LINE_FEED'>Test literal_with_LINE_FEED: C14N literal_with_LINE_FEED</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -481,10 +558,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#literal_with_numeric_escape8'>Test literal_with_numeric_escape8: C14N literal_with_numeric_escape8</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -497,10 +580,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#literal_with_REVERSE_SOLIDUS2'>Test literal_with_REVERSE_SOLIDUS2: C14N literal_with_REVERSE_SOLIDUS2</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -513,10 +602,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#literal_with_string_dt'>Test literal_with_string_dt: C14N literal_with_string_dt</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -529,10 +624,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#literal_with_UTF8_boundaries'>Test literal_with_UTF8_boundaries: C14N literal_with_UTF8_boundaries</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -545,10 +646,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#minimal_whitespace-02'>Test minimal_whitespace-02: C14N minimal_whitespace-02</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -561,10 +668,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#triple-term-02'>Test triple-term-02: C14N triple-term-02</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -577,10 +690,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#triple-term-04'>Test triple-term-04: C14N triple-term-04</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -593,10 +712,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#nt-syntax-uri-02'>Test nt-syntax-uri-02: C14N nt-syntax-uri-02</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -609,10 +734,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#nt-syntax-uri-04'>Test nt-syntax-uri-04: C14N nt-syntax-uri-04</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -625,10 +756,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#nt-syntax-str-esc-02'>Test nt-syntax-str-esc-02: C14N nt-syntax-str-esc-02</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -641,10 +778,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/c14n#literal_needing_uchar_escaping-01'>Test literal_needing_uchar_escaping-01: C14N literal_needing_uchar_escaping-01</a>
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -657,10 +800,16 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='summary'>
             <td>
               Percentage passed out of 41 Tests
+            </td>
+            <td class='passed-all'>
+              100.0%
             </td>
             <td class='passed-all'>
               100.0%
@@ -683,6 +832,20 @@
                 Attean
                 <br />
                 (Perl)
+              </a>
+            </th>
+            <th>
+              <a href='#subj_Sophia_Rust'>
+                Sophia
+                <br />
+                (Rust)
+              </a>
+            </th>
+            <th>
+              <a href='#subj_eyemind_0_9_40_JavaScript'>
+                eyemind 0.9.40
+                <br />
+                (JavaScript)
               </a>
             </th>
             <th>
@@ -713,10 +876,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples12-02'>Test ntriples12-02: N-Triples-12 - object triple term, no whitespace</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -741,10 +916,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples12-bnode-1'>Test ntriples12-bnode-1: N-Triples-12 - Blank node subject</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -769,10 +956,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples-langdir-1'>Test ntriples-langdir-1: N-Triples literal with base direction ltr</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -797,10 +996,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples-version-1'>Test ntriples-version-1: N-Triples with version announcement</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -825,10 +1036,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples12-bad-02'>Test ntriples12-bad-02: N-Triples-12 - Bad - reified triple, literal subject</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -853,10 +1076,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples12-bad-04'>Test ntriples12-bad-04: N-Triples-12 - Bad - reified triple, blank node predicate</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -881,10 +1116,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples12-bad-06'>Test ntriples12-bad-06: N-Triples-12 - Bad - triple term, literal subject</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -909,10 +1156,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples12-bad-08'>Test ntriples12-bad-08: N-Triples-12 - Bad - triple term, blank node predicate</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -937,10 +1196,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples12-bad-10'>Test ntriples12-bad-10: N-Triples-12 - Bad - triple term as subject</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -965,10 +1236,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples12-bad-reified-1'>Test ntriples12-bad-reified-1: N-Triples-12 - Bad - subject reified triple</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -993,10 +1276,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples12-bad-reified-3'>Test ntriples12-bad-reified-3: N-Triples-12 - Bad - subject and object reified triples</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -1021,10 +1316,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples12-bnode-bad-annotated-syntax-1'>Test ntriples12-bnode-bad-annotated-syntax-1: N-Triples-12 - Bad - annotated triple, blank node subject</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -1049,10 +1356,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples-langdir-bad-1'>Test ntriples-langdir-bad-1: N-Triples literal- Bad - undefined base direction</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -1077,10 +1396,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples-langdir-bad-3'>Test ntriples-langdir-bad-3: N-Triples - Bad - literal with missing language tag</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -1105,10 +1436,22 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
           </tr>
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples-langdir-bad-5'>Test ntriples-langdir-bad-5: N-Triples - Bad - literal with missing language tag and direction</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -1127,6 +1470,12 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
             <td class='UNTESTED'>
               UNTESTED
             </td>
@@ -1137,6 +1486,12 @@
           <tr class='normative'>
             <td>
               <a href='https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-triples/syntax#ntriples-version-bad-2'>Test ntriples-version-bad-2: N-Triples with version announcement with non-string (numeric)</a>
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
             </td>
             <td class='PASS'>
               PASS
@@ -1155,6 +1510,12 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
             <td class='UNTESTED'>
               UNTESTED
             </td>
@@ -1169,6 +1530,12 @@
             <td class='PASS'>
               PASS
             </td>
+            <td class='PASS'>
+              PASS
+            </td>
+            <td class='PASS'>
+              PASS
+            </td>
             <td class='UNTESTED'>
               UNTESTED
             </td>
@@ -1179,6 +1546,12 @@
           <tr class='summary'>
             <td>
               Percentage passed out of 34 Tests
+            </td>
+            <td class='passed-all'>
+              100.0%
+            </td>
+            <td class='passed-all'>
+              100.0%
             </td>
             <td class='passed-all'>
               100.0%
@@ -1250,8 +1623,114 @@
             </dd>
           </dl>
         </dd>
-        <dt id='subj_rdf12conv_Python'>
+        <dt id='subj_Sophia_Rust'>
           <span class='secno'>A.2</span>
+          <a href='https://champin.net/software/#sophia'>
+            <span about='https://champin.net/software/#sophia' property='doap:name'>Sophia</span>
+          </a>
+        </dt>
+        <dd>
+          <dl>
+            <dt>Description</dt>
+            <dd lang='en' property='doap:description'>A Rust toolkit for RDF and Linked Data.</dd>
+            <dt>Release</dt>
+            <dd property='doap:release'><span property='doap:revision'>0.10.0</span></dd>
+            <dt>Programming Language</dt>
+            <dd property='doap:programming-language'>Rust</dd>
+            <dt>Home Page</dt>
+            <dd>
+              <a href='https://pchampin.github.io/sophia_rs/' property='doap:homepage'>
+                https://pchampin.github.io/sophia_rs/
+              </a>
+            </dd>
+            <dt>Developer</dt>
+            <dd rel='doap:developer'>
+              <div>
+                <a href='https://champin.net/#pa'>
+                  <span property='foaf:name'>Pierre-Antoine Champin</span>
+                </a>
+                <a href='https://champin.net/' property='foaf:homepage'>
+                  https://champin.net/
+                </a>
+              </div>
+            </dd>
+            <dt>
+              Test Suite Compliance
+            </dt>
+            <dd>
+              <table class='report'>
+                <tbody>
+                  <tr>
+                    <td>
+                      RDF 1.2 N-Triples Canonicalization Test Suite
+                    </td>
+                    <td class='passed-all'>
+                      41/41 (100.0%)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      RDF 1.2 N-Triples Syntax Tests
+                    </td>
+                    <td class='passed-all'>
+                      34/34 (100.0%)
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </dd>
+          </dl>
+        </dd>
+        <dt id='subj_eyemind_0_9_40_JavaScript'>
+          <span class='secno'>A.3</span>
+          <a href='https://github.com/eyereasoner/eyemind'>
+            <span about='https://github.com/eyereasoner/eyemind' property='doap:name'>eyemind 0.9.40</span>
+          </a>
+        </dt>
+        <dd>
+          <dl>
+            <dt>Release</dt>
+            <dd property='doap:release'><span property='doap:revision'>0.9.40</span></dd>
+            <dt>Programming Language</dt>
+            <dd property='doap:programming-language'>JavaScript</dd>
+            <dt>Home Page</dt>
+            <dd>
+              <a href='https://eyereasoner.github.io/eyemind/' property='doap:homepage'>
+                https://eyereasoner.github.io/eyemind/
+              </a>
+            </dd>
+            <dt>Developer</dt>
+            <dd rel='doap:developer'>
+              <div>
+                <a href='https://github.com/josd'>
+                  <span property='foaf:name'>Jos De Roo</span>
+                </a>
+                <a href='{&quot;@id&quot; =&gt; &quot;https://github.com/josd&quot;, &quot;@type&quot; =&gt; [&quot;Assertor&quot;, &quot;foaf:Person&quot;], &quot;foaf:name&quot; =&gt; &quot;Jos De Roo&quot;, &quot;foaf:homepage&quot; =&gt; &quot;https://github.com/josd&quot;}' property='foaf:homepage'>
+                  https://github.com/josd
+                </a>
+              </div>
+            </dd>
+            <dt>
+              Test Suite Compliance
+            </dt>
+            <dd>
+              <table class='report'>
+                <tbody>
+                  <tr>
+                    <td>
+                      RDF 1.2 N-Triples Syntax Tests
+                    </td>
+                    <td class='passed-all'>
+                      34/34 (100.0%)
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </dd>
+          </dl>
+        </dd>
+        <dt id='subj_rdf12conv_Python'>
+          <span class='secno'>A.4</span>
           <a href='https://pypi.org/project/rdf12conv/0.3.0/'>
             <span about='https://pypi.org/project/rdf12conv/0.3.0/' property='doap:name'>rdf12conv</span>
           </a>
@@ -1307,7 +1786,7 @@
           </dl>
         </dd>
         <dt id='subj_n3_JavaScript'>
-          <span class='secno'>A.3</span>
+          <span class='secno'>A.5</span>
           <a href='https://www.npmjs.com/package/n3/'>
             <span about='https://www.npmjs.com/package/n3/' property='doap:name'>n3</span>
           </a>
@@ -1368,10 +1847,16 @@
           <a class='source' href='attean-rdf12-ntriples.ttl'>attean-rdf12-ntriples.ttl</a>
         </li>
         <li>
+          <a class='source' href='eyemind-rdf12-n-triples.ttl'>eyemind-rdf12-n-triples.ttl</a>
+        </li>
+        <li>
           <a class='source' href='n3-js-ntriples.ttl'>n3-js-ntriples.ttl</a>
         </li>
         <li>
           <a class='source' href='rdf12conv-n-triples-earl.ttl'>rdf12conv-n-triples-earl.ttl</a>
+        </li>
+        <li>
+          <a class='source' href='sophia.ttl'>sophia.ttl</a>
         </li>
       </ul>
     </section>

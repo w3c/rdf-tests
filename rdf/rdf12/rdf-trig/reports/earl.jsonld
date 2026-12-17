@@ -135,7 +135,7 @@
       "name": "earl-report-0.9.1",
       "doap:created": {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-17"
       },
       "revision": "0.9.1"
     },
@@ -145,8 +145,10 @@
   },
   "assertions": [
     "attean-rdf12-trig.ttl",
+    "eyemind-rdf12-trig.ttl",
     "n3-js-trig.ttl",
-    "rdf12conv-trig-earl.ttl"
+    "rdf12conv-trig-earl.ttl",
+    "sophia.ttl"
   ],
   "testSubjects": [
     {
@@ -173,6 +175,68 @@
       }
     },
     {
+      "@id": "https://champin.net/software/#sophia",
+      "@type": [
+        "doap:Project",
+        "TestSubject",
+        "Software"
+      ],
+      "name": "Sophia",
+      "developer": [
+        {
+          "@id": "https://champin.net/#pa",
+          "@type": [
+            "foaf:Person",
+            "Assertor"
+          ],
+          "foaf:name": "Pierre-Antoine Champin",
+          "foaf:homepage": "https://champin.net/"
+        }
+      ],
+      "homepage": "https://pchampin.github.io/sophia_rs/",
+      "doapDesc": "A Rust toolkit for RDF and Linked Data.",
+      "language": "Rust",
+      "release": {
+        "@id": "_:b448",
+        "revision": "0.10.0"
+      }
+    },
+    {
+      "@id": "https://github.com/eyereasoner/eyemind",
+      "@type": [
+        "doap:Project",
+        "TestSubject",
+        "Software"
+      ],
+      "name": "eyemind 0.9.40",
+      "developer": [
+        {
+          "@id": "https://github.com/josd",
+          "@type": [
+            "Assertor",
+            "foaf:Person"
+          ],
+          "foaf:name": "Jos De Roo",
+          "foaf:homepage": {
+            "@id": "https://github.com/josd",
+            "@type": [
+              "Assertor",
+              "foaf:Person"
+            ],
+            "foaf:name": "Jos De Roo",
+            "foaf:homepage": "https://github.com/josd"
+          }
+        }
+      ],
+      "homepage": "https://eyereasoner.github.io/eyemind/",
+      "doap:description": "eyemind, a dependency-free reasoner for Logic Script in JavaScript, with forward and backward reasoning and checkable proofs, which interoperates with RDF 1.2, Notation3, SPARQL 1.2, SPARQL 1.2 RL and SHACL 1.2. Run against the W3C RDF 1.1 and 1.2 test suites at https://github.com/w3c/rdf-tests commit 3cbb83bd6d325bcddb1e2496037adb770a9cd769 with npm test. An untested case uses what eyemind does not implement.",
+      "language": "JavaScript",
+      "release": {
+        "@id": "_:b125",
+        "revision": "0.9.40"
+      }
+    },
+    {
       "@id": "https://pypi.org/project/rdf12conv/0.3.0/",
       "@type": [
         "doap:Project",
@@ -194,7 +258,7 @@
       "homepage": "https://github.com/domel/rdf12conv",
       "language": "Python",
       "release": {
-        "@id": "_:b196",
+        "@id": "_:b325",
         "revision": "unknown"
       }
     },
@@ -220,7 +284,7 @@
       "doapDesc": "Lightning fast, asynchronous, streaming Turtle / N3 / RDF library.",
       "language": "JavaScript",
       "release": {
-        "@id": "_:b125",
+        "@id": "_:b254",
         "revision": "unknown"
       }
     }
@@ -285,25 +349,52 @@
               }
             },
             {
-              "@id": "_:b233",
+              "@id": "_:b449",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-01",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b450",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b126",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-01",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b127",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b362",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-01",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b234",
+                "@id": "_:b363",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b319",
+              "@id": "_:b577",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-01",
               "result": {
-                "@id": "_:b320",
+                "@id": "_:b578",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -335,25 +426,52 @@
               }
             },
             {
-              "@id": "_:b235",
+              "@id": "_:b451",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-02",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b452",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b128",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-02",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b129",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b364",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-02",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b236",
+                "@id": "_:b365",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b321",
+              "@id": "_:b579",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-02",
               "result": {
-                "@id": "_:b322",
+                "@id": "_:b580",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -385,25 +503,52 @@
               }
             },
             {
-              "@id": "_:b237",
+              "@id": "_:b453",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-03",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b454",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b130",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-03",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b131",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b366",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-03",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b238",
+                "@id": "_:b367",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b323",
+              "@id": "_:b581",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-03",
               "result": {
-                "@id": "_:b324",
+                "@id": "_:b582",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -435,25 +580,52 @@
               }
             },
             {
-              "@id": "_:b239",
+              "@id": "_:b455",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-04",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b456",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b132",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-04",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b133",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b368",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-04",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b240",
+                "@id": "_:b369",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b325",
+              "@id": "_:b583",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-04",
               "result": {
-                "@id": "_:b326",
+                "@id": "_:b584",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -485,25 +657,52 @@
               }
             },
             {
-              "@id": "_:b241",
+              "@id": "_:b457",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-05",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b458",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b134",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-05",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b135",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b370",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-05",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b242",
+                "@id": "_:b371",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b327",
+              "@id": "_:b585",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-05",
               "result": {
-                "@id": "_:b328",
+                "@id": "_:b586",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -535,25 +734,52 @@
               }
             },
             {
-              "@id": "_:b243",
+              "@id": "_:b459",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-06",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b460",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b136",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-06",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b137",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b372",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-06",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b244",
+                "@id": "_:b373",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b329",
+              "@id": "_:b587",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-06",
               "result": {
-                "@id": "_:b330",
+                "@id": "_:b588",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -585,25 +811,52 @@
               }
             },
             {
-              "@id": "_:b245",
+              "@id": "_:b461",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-07",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b462",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b138",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-07",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b139",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b374",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-07",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b246",
+                "@id": "_:b375",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b331",
+              "@id": "_:b589",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-07",
               "result": {
-                "@id": "_:b332",
+                "@id": "_:b590",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -635,25 +888,52 @@
               }
             },
             {
-              "@id": "_:b247",
+              "@id": "_:b463",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-08",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b464",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b140",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-08",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b141",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b376",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-08",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b248",
+                "@id": "_:b377",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b333",
+              "@id": "_:b591",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-08",
               "result": {
-                "@id": "_:b334",
+                "@id": "_:b592",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -685,25 +965,52 @@
               }
             },
             {
-              "@id": "_:b223",
+              "@id": "_:b465",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-1",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b466",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b142",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-1",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b143",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b352",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-1",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b224",
+                "@id": "_:b353",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b335",
+              "@id": "_:b593",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-1",
               "result": {
-                "@id": "_:b336",
+                "@id": "_:b594",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -735,25 +1042,52 @@
               }
             },
             {
-              "@id": "_:b225",
+              "@id": "_:b467",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-2",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b468",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b144",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-2",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b145",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b354",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-2",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b226",
+                "@id": "_:b355",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b337",
+              "@id": "_:b595",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-2",
               "result": {
-                "@id": "_:b338",
+                "@id": "_:b596",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -785,25 +1119,52 @@
               }
             },
             {
-              "@id": "_:b197",
+              "@id": "_:b469",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-01",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b470",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b146",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-01",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b147",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b326",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-01",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b198",
+                "@id": "_:b327",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b339",
+              "@id": "_:b597",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-01",
               "result": {
-                "@id": "_:b340",
+                "@id": "_:b598",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -835,25 +1196,52 @@
               }
             },
             {
-              "@id": "_:b199",
+              "@id": "_:b471",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-02",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b472",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b148",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-02",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b149",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b328",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-02",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b200",
+                "@id": "_:b329",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b341",
+              "@id": "_:b599",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-02",
               "result": {
-                "@id": "_:b342",
+                "@id": "_:b600",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -885,25 +1273,52 @@
               }
             },
             {
-              "@id": "_:b201",
+              "@id": "_:b473",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-03",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b474",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b150",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-03",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b151",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b330",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-03",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b202",
+                "@id": "_:b331",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b343",
+              "@id": "_:b601",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-03",
               "result": {
-                "@id": "_:b344",
+                "@id": "_:b602",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -935,25 +1350,52 @@
               }
             },
             {
-              "@id": "_:b203",
+              "@id": "_:b475",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-04",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b476",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b152",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-04",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b153",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b332",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-04",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b204",
+                "@id": "_:b333",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b345",
+              "@id": "_:b603",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-04",
               "result": {
-                "@id": "_:b346",
+                "@id": "_:b604",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -985,25 +1427,52 @@
               }
             },
             {
-              "@id": "_:b205",
+              "@id": "_:b477",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-05",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b478",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b154",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-05",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b155",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b334",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-05",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b206",
+                "@id": "_:b335",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b347",
+              "@id": "_:b605",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-05",
               "result": {
-                "@id": "_:b348",
+                "@id": "_:b606",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -1035,25 +1504,52 @@
               }
             },
             {
-              "@id": "_:b207",
+              "@id": "_:b479",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-06",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b480",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b156",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-06",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b157",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b336",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-06",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b208",
+                "@id": "_:b337",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b349",
+              "@id": "_:b607",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-06",
               "result": {
-                "@id": "_:b350",
+                "@id": "_:b608",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -1085,25 +1581,52 @@
               }
             },
             {
-              "@id": "_:b209",
+              "@id": "_:b481",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-07",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b482",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b158",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-07",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b159",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b338",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-07",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b210",
+                "@id": "_:b339",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b351",
+              "@id": "_:b609",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-07",
               "result": {
-                "@id": "_:b352",
+                "@id": "_:b610",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -1135,25 +1658,52 @@
               }
             },
             {
-              "@id": "_:b211",
+              "@id": "_:b483",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-08",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b484",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b160",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-08",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b161",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b340",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-08",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b212",
+                "@id": "_:b341",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b353",
+              "@id": "_:b611",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-08",
               "result": {
-                "@id": "_:b354",
+                "@id": "_:b612",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -1185,25 +1735,52 @@
               }
             },
             {
-              "@id": "_:b213",
+              "@id": "_:b485",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-09",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b486",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b162",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-09",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b163",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b342",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-09",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b214",
+                "@id": "_:b343",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b355",
+              "@id": "_:b613",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-09",
               "result": {
-                "@id": "_:b356",
+                "@id": "_:b614",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -1235,25 +1812,52 @@
               }
             },
             {
-              "@id": "_:b215",
+              "@id": "_:b487",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-10",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b488",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b164",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-10",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b165",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b344",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-10",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b216",
+                "@id": "_:b345",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b357",
+              "@id": "_:b615",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-10",
               "result": {
-                "@id": "_:b358",
+                "@id": "_:b616",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -1285,25 +1889,52 @@
               }
             },
             {
-              "@id": "_:b217",
+              "@id": "_:b489",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-11",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b490",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b166",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-11",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b167",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b346",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-11",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b218",
+                "@id": "_:b347",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b359",
+              "@id": "_:b617",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-11",
               "result": {
-                "@id": "_:b360",
+                "@id": "_:b618",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -1335,25 +1966,52 @@
               }
             },
             {
-              "@id": "_:b219",
+              "@id": "_:b491",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-12",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b492",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b168",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-12",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b169",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b348",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-12",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b220",
+                "@id": "_:b349",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b361",
+              "@id": "_:b619",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-12",
               "result": {
-                "@id": "_:b362",
+                "@id": "_:b620",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -1385,25 +2043,52 @@
               }
             },
             {
-              "@id": "_:b221",
+              "@id": "_:b493",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-13",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b494",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b170",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-13",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b171",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b350",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-13",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b222",
+                "@id": "_:b351",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b363",
+              "@id": "_:b621",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-13",
               "result": {
-                "@id": "_:b364",
+                "@id": "_:b622",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -1435,25 +2120,52 @@
               }
             },
             {
-              "@id": "_:b227",
+              "@id": "_:b495",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-01",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b496",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b172",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-01",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b173",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b356",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-01",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b228",
+                "@id": "_:b357",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b365",
+              "@id": "_:b623",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-01",
               "result": {
-                "@id": "_:b366",
+                "@id": "_:b624",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -1485,25 +2197,52 @@
               }
             },
             {
-              "@id": "_:b229",
+              "@id": "_:b497",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-02",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b498",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b174",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-02",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b175",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b358",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-02",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b230",
+                "@id": "_:b359",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b367",
+              "@id": "_:b625",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-02",
               "result": {
-                "@id": "_:b368",
+                "@id": "_:b626",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -1535,25 +2274,52 @@
               }
             },
             {
-              "@id": "_:b231",
+              "@id": "_:b499",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-03",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b500",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b176",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-03",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b177",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b360",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-03",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b232",
+                "@id": "_:b361",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b369",
+              "@id": "_:b627",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-03",
               "result": {
-                "@id": "_:b370",
+                "@id": "_:b628",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -1621,27 +2387,54 @@
               }
             },
             {
-              "@id": "_:b249",
+              "@id": "_:b501",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-1",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b502",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b178",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-1",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b179",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b378",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-1",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b250",
+                "@id": "_:b379",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b126",
+              "@id": "_:b255",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-1",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b127",
+                "@id": "_:b256",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -1671,27 +2464,54 @@
               }
             },
             {
-              "@id": "_:b251",
+              "@id": "_:b503",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-2",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b504",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b180",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-2",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b181",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b380",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-2",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b252",
+                "@id": "_:b381",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b128",
+              "@id": "_:b257",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-2",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b129",
+                "@id": "_:b258",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -1721,27 +2541,54 @@
               }
             },
             {
-              "@id": "_:b253",
+              "@id": "_:b505",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-3",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b506",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b182",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-3",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b183",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b382",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-3",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b254",
+                "@id": "_:b383",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b130",
+              "@id": "_:b259",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-3",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b131",
+                "@id": "_:b260",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -1771,27 +2618,54 @@
               }
             },
             {
-              "@id": "_:b255",
+              "@id": "_:b507",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-4",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b508",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b184",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-4",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b185",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b384",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-4",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b256",
+                "@id": "_:b385",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b132",
+              "@id": "_:b261",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-4",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b133",
+                "@id": "_:b262",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -1821,27 +2695,54 @@
               }
             },
             {
-              "@id": "_:b307",
+              "@id": "_:b509",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-1",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b510",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b186",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-1",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b187",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b436",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-1",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b308",
+                "@id": "_:b437",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b134",
+              "@id": "_:b263",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-1",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b135",
+                "@id": "_:b264",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -1871,27 +2772,54 @@
               }
             },
             {
-              "@id": "_:b309",
+              "@id": "_:b511",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-2",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b512",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b188",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-2",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b189",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b438",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-2",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b310",
+                "@id": "_:b439",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b136",
+              "@id": "_:b265",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-2",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b137",
+                "@id": "_:b266",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -1921,27 +2849,54 @@
               }
             },
             {
-              "@id": "_:b311",
+              "@id": "_:b513",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-3",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b514",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b190",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-3",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b191",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b440",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-3",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b312",
+                "@id": "_:b441",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b138",
+              "@id": "_:b267",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-3",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b139",
+                "@id": "_:b268",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -1971,27 +2926,54 @@
               }
             },
             {
-              "@id": "_:b313",
+              "@id": "_:b515",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-4",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b516",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b192",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-4",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b193",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b442",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-4",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b314",
+                "@id": "_:b443",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b140",
+              "@id": "_:b269",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-4",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b141",
+                "@id": "_:b270",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2021,27 +3003,54 @@
               }
             },
             {
-              "@id": "_:b315",
+              "@id": "_:b517",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-1",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b518",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b194",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-1",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b195",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b444",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-1",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b316",
+                "@id": "_:b445",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b142",
+              "@id": "_:b271",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-1",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b143",
+                "@id": "_:b272",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2071,27 +3080,54 @@
               }
             },
             {
-              "@id": "_:b317",
+              "@id": "_:b519",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-2",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b520",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b196",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-2",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b197",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b446",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-2",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b318",
+                "@id": "_:b447",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b144",
+              "@id": "_:b273",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-2",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b145",
+                "@id": "_:b274",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2121,27 +3157,54 @@
               }
             },
             {
-              "@id": "_:b305",
+              "@id": "_:b521",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-compound-1",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b522",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b198",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-compound-1",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b199",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b434",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-compound-1",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b306",
+                "@id": "_:b435",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b146",
+              "@id": "_:b275",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-compound-1",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b147",
+                "@id": "_:b276",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2171,27 +3234,54 @@
               }
             },
             {
-              "@id": "_:b299",
+              "@id": "_:b523",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-1",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b524",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b200",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-1",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b201",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b428",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-1",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b300",
+                "@id": "_:b429",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b148",
+              "@id": "_:b277",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-1",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b149",
+                "@id": "_:b278",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2221,27 +3311,54 @@
               }
             },
             {
-              "@id": "_:b301",
+              "@id": "_:b525",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-2",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b526",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b202",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-2",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b203",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b430",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-2",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b302",
+                "@id": "_:b431",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b150",
+              "@id": "_:b279",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-2",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b151",
+                "@id": "_:b280",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2271,27 +3388,54 @@
               }
             },
             {
-              "@id": "_:b303",
+              "@id": "_:b527",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-3",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b528",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b204",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-3",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b205",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b432",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-3",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b304",
+                "@id": "_:b433",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b152",
+              "@id": "_:b281",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-3",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b153",
+                "@id": "_:b282",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2321,27 +3465,54 @@
               }
             },
             {
-              "@id": "_:b273",
+              "@id": "_:b529",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-1",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b530",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b206",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-1",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b207",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b402",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-1",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b274",
+                "@id": "_:b403",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b154",
+              "@id": "_:b283",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-1",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b155",
+                "@id": "_:b284",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2371,27 +3542,54 @@
               }
             },
             {
-              "@id": "_:b275",
+              "@id": "_:b531",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-2",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b532",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b208",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-2",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b209",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b404",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-2",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b276",
+                "@id": "_:b405",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b156",
+              "@id": "_:b285",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-2",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b157",
+                "@id": "_:b286",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2421,27 +3619,54 @@
               }
             },
             {
-              "@id": "_:b277",
+              "@id": "_:b533",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-3",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b534",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b210",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-3",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b211",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b406",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-3",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b278",
+                "@id": "_:b407",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b158",
+              "@id": "_:b287",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-3",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b159",
+                "@id": "_:b288",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2471,27 +3696,54 @@
               }
             },
             {
-              "@id": "_:b279",
+              "@id": "_:b535",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-4",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b536",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b212",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-4",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b213",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b408",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-4",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b280",
+                "@id": "_:b409",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b160",
+              "@id": "_:b289",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-4",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b161",
+                "@id": "_:b290",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2521,27 +3773,54 @@
               }
             },
             {
-              "@id": "_:b281",
+              "@id": "_:b537",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-5",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b538",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b214",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-5",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b215",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b410",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-5",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b282",
+                "@id": "_:b411",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b162",
+              "@id": "_:b291",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-5",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b163",
+                "@id": "_:b292",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2571,27 +3850,54 @@
               }
             },
             {
-              "@id": "_:b283",
+              "@id": "_:b539",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-6",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b540",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b216",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-6",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b217",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b412",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-6",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b284",
+                "@id": "_:b413",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b164",
+              "@id": "_:b293",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-6",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b165",
+                "@id": "_:b294",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2621,27 +3927,54 @@
               }
             },
             {
-              "@id": "_:b285",
+              "@id": "_:b541",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-7",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b542",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b218",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-7",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b219",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b414",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-7",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b286",
+                "@id": "_:b415",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b166",
+              "@id": "_:b295",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-7",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b167",
+                "@id": "_:b296",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2671,27 +4004,54 @@
               }
             },
             {
-              "@id": "_:b257",
+              "@id": "_:b543",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-1",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b544",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b220",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-1",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b221",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b386",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-1",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b258",
+                "@id": "_:b387",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b168",
+              "@id": "_:b297",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-1",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b169",
+                "@id": "_:b298",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2721,27 +4081,54 @@
               }
             },
             {
-              "@id": "_:b259",
+              "@id": "_:b545",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-2",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b546",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b222",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-2",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b223",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b388",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-2",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b260",
+                "@id": "_:b389",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b170",
+              "@id": "_:b299",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-2",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b171",
+                "@id": "_:b300",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2771,27 +4158,54 @@
               }
             },
             {
-              "@id": "_:b261",
+              "@id": "_:b547",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-3",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b548",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b224",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-3",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b225",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b390",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-3",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b262",
+                "@id": "_:b391",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b172",
+              "@id": "_:b301",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-3",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b173",
+                "@id": "_:b302",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2821,27 +4235,54 @@
               }
             },
             {
-              "@id": "_:b263",
+              "@id": "_:b549",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-4",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b550",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b226",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-4",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b227",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b392",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-4",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b264",
+                "@id": "_:b393",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b174",
+              "@id": "_:b303",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-4",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b175",
+                "@id": "_:b304",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2871,27 +4312,54 @@
               }
             },
             {
-              "@id": "_:b265",
+              "@id": "_:b551",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-5",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b552",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b228",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-5",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b229",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b394",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-5",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b266",
+                "@id": "_:b395",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b176",
+              "@id": "_:b305",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-5",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b177",
+                "@id": "_:b306",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2921,27 +4389,54 @@
               }
             },
             {
-              "@id": "_:b267",
+              "@id": "_:b553",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-6",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b554",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b230",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-6",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b231",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b396",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-6",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b268",
+                "@id": "_:b397",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b178",
+              "@id": "_:b307",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-6",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b179",
+                "@id": "_:b308",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -2971,27 +4466,54 @@
               }
             },
             {
-              "@id": "_:b269",
+              "@id": "_:b555",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-7",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b556",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b232",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-7",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b233",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b398",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-7",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b270",
+                "@id": "_:b399",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b180",
+              "@id": "_:b309",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-7",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b181",
+                "@id": "_:b310",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -3021,27 +4543,54 @@
               }
             },
             {
-              "@id": "_:b271",
+              "@id": "_:b557",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-8",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b558",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b234",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-8",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b235",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b400",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-8",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b272",
+                "@id": "_:b401",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b182",
+              "@id": "_:b311",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-8",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b183",
+                "@id": "_:b312",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -3071,27 +4620,54 @@
               }
             },
             {
-              "@id": "_:b287",
+              "@id": "_:b559",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-1",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b560",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b236",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-1",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b237",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b416",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-1",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b288",
+                "@id": "_:b417",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b184",
+              "@id": "_:b313",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-1",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b185",
+                "@id": "_:b314",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -3121,27 +4697,54 @@
               }
             },
             {
-              "@id": "_:b289",
+              "@id": "_:b561",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-2",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b562",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b238",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-2",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b239",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b418",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-2",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b290",
+                "@id": "_:b419",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b186",
+              "@id": "_:b315",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-2",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b187",
+                "@id": "_:b316",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -3171,27 +4774,54 @@
               }
             },
             {
-              "@id": "_:b291",
+              "@id": "_:b563",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-1",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b564",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b240",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-1",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b241",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b420",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-1",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b292",
+                "@id": "_:b421",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b188",
+              "@id": "_:b317",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-1",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b189",
+                "@id": "_:b318",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -3221,27 +4851,54 @@
               }
             },
             {
-              "@id": "_:b293",
+              "@id": "_:b565",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-2",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b566",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b242",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-2",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b243",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b422",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-2",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b294",
+                "@id": "_:b423",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b190",
+              "@id": "_:b319",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-2",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b191",
+                "@id": "_:b320",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -3271,27 +4928,54 @@
               }
             },
             {
-              "@id": "_:b295",
+              "@id": "_:b567",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-1",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b568",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b244",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-1",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b245",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b424",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-1",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b296",
+                "@id": "_:b425",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b192",
+              "@id": "_:b321",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-1",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b193",
+                "@id": "_:b322",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -3321,27 +5005,54 @@
               }
             },
             {
-              "@id": "_:b297",
+              "@id": "_:b569",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-2",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b570",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b246",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-2",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b247",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b426",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-2",
               "assertedBy": "https://github.com/domel#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b298",
+                "@id": "_:b427",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
             },
             {
-              "@id": "_:b194",
+              "@id": "_:b323",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-2",
               "assertedBy": "https://ruben.verborgh.org/",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b195",
+                "@id": "_:b324",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -3359,36 +5070,63 @@
           "testAction": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-base-bad-3.trig",
           "assertions": [
             {
-              "@id": "_:b371",
+              "@id": "_:b629",
               "@type": "Assertion",
               "subject": "http://purl.org/NET/cpan-uri/dist/Attean/v_0-040",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3",
               "result": {
-                "@id": "_:b372",
+                "@id": "_:b630",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
               "assertedBy": null
             },
             {
-              "@id": "_:b375",
+              "@id": "_:b571",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b572",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b248",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b249",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b633",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3",
               "result": {
-                "@id": "_:b376",
+                "@id": "_:b634",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
               "assertedBy": null
             },
             {
-              "@id": "_:b373",
+              "@id": "_:b631",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3",
               "result": {
-                "@id": "_:b374",
+                "@id": "_:b632",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -3407,36 +5145,63 @@
           "testAction": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-base-bad-4.trig",
           "assertions": [
             {
-              "@id": "_:b377",
+              "@id": "_:b635",
               "@type": "Assertion",
               "subject": "http://purl.org/NET/cpan-uri/dist/Attean/v_0-040",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4",
               "result": {
-                "@id": "_:b378",
+                "@id": "_:b636",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
               "assertedBy": null
             },
             {
-              "@id": "_:b381",
+              "@id": "_:b573",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b574",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b250",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b251",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b639",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4",
               "result": {
-                "@id": "_:b382",
+                "@id": "_:b640",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
               "assertedBy": null
             },
             {
-              "@id": "_:b379",
+              "@id": "_:b637",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4",
               "result": {
-                "@id": "_:b380",
+                "@id": "_:b638",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
@@ -3455,36 +5220,63 @@
           "testAction": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-base-bad-5.trig",
           "assertions": [
             {
-              "@id": "_:b383",
+              "@id": "_:b641",
               "@type": "Assertion",
               "subject": "http://purl.org/NET/cpan-uri/dist/Attean/v_0-040",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5",
               "result": {
-                "@id": "_:b384",
+                "@id": "_:b642",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
               "assertedBy": null
             },
             {
-              "@id": "_:b387",
+              "@id": "_:b575",
+              "@type": "Assertion",
+              "subject": "https://champin.net/software/#sophia",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5",
+              "assertedBy": "https://champin.net/#pa",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b576",
+                "@type": "TestResult",
+                "outcome": "earl:passed"
+              }
+            },
+            {
+              "@id": "_:b252",
+              "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b253",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b645",
               "@type": "Assertion",
               "subject": "https://pypi.org/project/rdf12conv/0.3.0/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5",
               "result": {
-                "@id": "_:b388",
+                "@id": "_:b646",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },
               "assertedBy": null
             },
             {
-              "@id": "_:b385",
+              "@id": "_:b643",
               "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/n3/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5",
               "result": {
-                "@id": "_:b386",
+                "@id": "_:b644",
                 "@type": "TestResult",
                 "outcome": "earl:untested"
               },

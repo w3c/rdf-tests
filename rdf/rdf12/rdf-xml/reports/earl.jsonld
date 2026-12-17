@@ -135,7 +135,7 @@
       "name": "earl-report-0.9.1",
       "doap:created": {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-17"
       },
       "revision": "0.9.1"
     },
@@ -144,9 +144,45 @@
     ]
   },
   "assertions": [
+    "eyemind-rdf12-xml.ttl",
     "rdfxml-streaming-parser-js.ttl"
   ],
   "testSubjects": [
+    {
+      "@id": "https://github.com/eyereasoner/eyemind",
+      "@type": [
+        "doap:Project",
+        "TestSubject",
+        "Software"
+      ],
+      "name": "eyemind 0.9.40",
+      "developer": [
+        {
+          "@id": "https://github.com/josd",
+          "@type": [
+            "Assertor",
+            "foaf:Person"
+          ],
+          "foaf:name": "Jos De Roo",
+          "foaf:homepage": {
+            "@id": "https://github.com/josd",
+            "@type": [
+              "Assertor",
+              "foaf:Person"
+            ],
+            "foaf:name": "Jos De Roo",
+            "foaf:homepage": "https://github.com/josd"
+          }
+        }
+      ],
+      "homepage": "https://eyereasoner.github.io/eyemind/",
+      "doap:description": "eyemind, a dependency-free reasoner for Logic Script in JavaScript, with forward and backward reasoning and checkable proofs, which interoperates with RDF 1.2, Notation3, SPARQL 1.2, SPARQL 1.2 RL and SHACL 1.2. Run against the W3C RDF 1.1 and 1.2 test suites at https://github.com/w3c/rdf-tests commit 3cbb83bd6d325bcddb1e2496037adb770a9cd769 with npm test. An untested case uses what eyemind does not implement.",
+      "language": "JavaScript",
+      "release": {
+        "@id": "_:b2",
+        "revision": "0.9.40"
+      }
+    },
     {
       "@id": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
       "@type": [
@@ -170,7 +206,7 @@
       "doapDesc": "Streaming RDF/XML parser",
       "language": "JavaScript",
       "release": {
-        "@id": "_:b2",
+        "@id": "_:b65",
         "revision": "unknown"
       }
     }
@@ -226,12 +262,26 @@
             {
               "@id": "_:b3",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-dir-01",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b4",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b66",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-dir-01",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b4",
+                "@id": "_:b67",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -253,12 +303,26 @@
             {
               "@id": "_:b5",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-dir-02",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b6",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b68",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-dir-02",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b6",
+                "@id": "_:b69",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -280,12 +344,26 @@
             {
               "@id": "_:b7",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-dir-03",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b8",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b70",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-dir-03",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b8",
+                "@id": "_:b71",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -307,12 +385,26 @@
             {
               "@id": "_:b9",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-dir-04",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b10",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b72",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-dir-04",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b10",
+                "@id": "_:b73",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -334,12 +426,26 @@
             {
               "@id": "_:b11",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-dir-05",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b12",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b74",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-dir-05",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b12",
+                "@id": "_:b75",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -361,12 +467,26 @@
             {
               "@id": "_:b13",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-dir-06",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b14",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b76",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-dir-06",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b14",
+                "@id": "_:b77",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -388,12 +508,26 @@
             {
               "@id": "_:b15",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-01",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b16",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b78",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-01",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b16",
+                "@id": "_:b79",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -415,12 +549,26 @@
             {
               "@id": "_:b17",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-02",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b18",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b80",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-02",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b18",
+                "@id": "_:b81",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -442,12 +590,26 @@
             {
               "@id": "_:b19",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-03",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b20",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b82",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-03",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b20",
+                "@id": "_:b83",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -469,12 +631,26 @@
             {
               "@id": "_:b21",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-04",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b22",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b84",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-04",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b22",
+                "@id": "_:b85",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -496,12 +672,26 @@
             {
               "@id": "_:b23",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-05",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b24",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b86",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-05",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b24",
+                "@id": "_:b87",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -523,12 +713,26 @@
             {
               "@id": "_:b25",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-06",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b26",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b88",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-06",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b26",
+                "@id": "_:b89",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -549,12 +753,26 @@
             {
               "@id": "_:b27",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-07",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b28",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b90",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-07",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b28",
+                "@id": "_:b91",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -575,12 +793,26 @@
             {
               "@id": "_:b29",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-08",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b30",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b92",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-tt-08",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b30",
+                "@id": "_:b93",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -602,12 +834,26 @@
             {
               "@id": "_:b31",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-01",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b32",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b94",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-01",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b32",
+                "@id": "_:b95",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -629,12 +875,26 @@
             {
               "@id": "_:b33",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-02",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b34",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b96",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-02",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b34",
+                "@id": "_:b97",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -656,12 +916,26 @@
             {
               "@id": "_:b35",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-03",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b36",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b98",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-03",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b36",
+                "@id": "_:b99",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -683,12 +957,26 @@
             {
               "@id": "_:b37",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-04",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b38",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b100",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-04",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b38",
+                "@id": "_:b101",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -710,12 +998,26 @@
             {
               "@id": "_:b39",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-05",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b40",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b102",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-05",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b40",
+                "@id": "_:b103",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -737,12 +1039,26 @@
             {
               "@id": "_:b41",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-06",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b42",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b104",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-06",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b42",
+                "@id": "_:b105",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -764,12 +1080,26 @@
             {
               "@id": "_:b43",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-07",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b44",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b106",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-07",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b44",
+                "@id": "_:b107",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -791,12 +1121,26 @@
             {
               "@id": "_:b45",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-08",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b46",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b108",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-08",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b46",
+                "@id": "_:b109",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -818,12 +1162,26 @@
             {
               "@id": "_:b47",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-09",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b48",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b110",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-09",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b48",
+                "@id": "_:b111",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -845,12 +1203,26 @@
             {
               "@id": "_:b49",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-10",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b50",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b112",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-10",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b50",
+                "@id": "_:b113",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -872,12 +1244,26 @@
             {
               "@id": "_:b51",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-11",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b52",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b114",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-11",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b52",
+                "@id": "_:b115",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -899,12 +1285,26 @@
             {
               "@id": "_:b53",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-12",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b54",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b116",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-12",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b54",
+                "@id": "_:b117",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -926,12 +1326,26 @@
             {
               "@id": "_:b55",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-13",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b56",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b118",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-13",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b56",
+                "@id": "_:b119",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -953,12 +1367,26 @@
             {
               "@id": "_:b57",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-14",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b58",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b120",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-14",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b58",
+                "@id": "_:b121",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -980,12 +1408,26 @@
             {
               "@id": "_:b59",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-15",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b60",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b122",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-15",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b60",
+                "@id": "_:b123",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -1007,12 +1449,26 @@
             {
               "@id": "_:b61",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-16",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b62",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b124",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-16",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b62",
+                "@id": "_:b125",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
@@ -1034,12 +1490,26 @@
             {
               "@id": "_:b63",
               "@type": "Assertion",
+              "subject": "https://github.com/eyereasoner/eyemind",
+              "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-reif-01",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
+              "result": {
+                "@id": "_:b64",
+                "@type": "TestResult",
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
+            },
+            {
+              "@id": "_:b126",
+              "@type": "Assertion",
               "subject": "https://www.npmjs.com/package/rdfxml-streaming-parser/",
               "test": "https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-xml/eval#rdf12-xml-an-reif-01",
               "assertedBy": "https://www.rubensworks.net/#me",
               "mode": "earl:automatic",
               "result": {
-                "@id": "_:b64",
+                "@id": "_:b127",
                 "@type": "TestResult",
                 "outcome": "earl:passed"
               }
