@@ -1,0 +1,73 @@
+{ "head": {
+    "vars": [ "s" , "o" ]
+  } ,
+  "results": {
+    "bindings": [
+      { 
+        "s": { "type": "uri" , "value": "http://example/a" } ,
+        "o": { "type": "uri" , "value": "http://example/a" }
+      } ,
+      { 
+        "s": { "type": "uri" , "value": "http://example/b" } ,
+        "o": { "type": "uri" , "value": "http://example/b" }
+      } ,
+      { 
+        "s": { "type": "uri" , "value": "http://example/c" } ,
+        "o": { "type": "uri" , "value": "http://example/c" }
+      } ,
+      { 
+        "s": { "type": "uri" , "value": "http://example/e" } ,
+        "o": { "type": "uri" , "value": "http://example/e" }
+      } ,
+      { 
+        "s": { "type": "uri" , "value": "http://example/r" } ,
+        "o": { "type": "uri" , "value": "http://example/r" }
+      } ,
+      { 
+        "s": { "type": "uri" , "value": "http://example/f" } ,
+        "o": { "type": "uri" , "value": "http://example/f" }
+      } ,
+      { 
+        "s": { "type": "uri" , "value": "http://example/g" } ,
+        "o": { "type": "uri" , "value": "http://example/g" }
+      } ,
+      { 
+        "s": {
+          "type": "triple" ,
+          "value": {
+            "subject": { "type": "uri" , "value": "http://example/c" } ,
+            "predicate": { "type": "uri" , "value": "http://example/p" } ,
+            "object": { "type": "uri" , "value": "http://example/d" }
+          }
+        } ,
+        "o": {
+          "type": "triple" ,
+          "value": {
+            "subject": { "type": "uri" , "value": "http://example/c" } ,
+            "predicate": { "type": "uri" , "value": "http://example/p" } ,
+            "object": { "type": "uri" , "value": "http://example/d" }
+          }
+        }
+      } ,
+      { 
+        "s": { "type": "uri" , "value": "http://example/a" } ,
+        "o": { "type": "uri" , "value": "http://example/b" }
+      } ,
+      { 
+        "s": { "type": "uri" , "value": "http://example/b" } ,
+        "o": {
+          "type": "triple" ,
+          "value": {
+            "subject": { "type": "uri" , "value": "http://example/c" } ,
+            "predicate": { "type": "uri" , "value": "http://example/p" } ,
+            "object": { "type": "uri" , "value": "http://example/d" }
+          }
+        }
+      } ,
+      { 
+        "s": { "type": "uri" , "value": "http://example/c" } ,
+        "o": { "type": "uri" , "value": "http://example/e" }
+      }
+    ]
+  }
+}
