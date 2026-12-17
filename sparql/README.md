@@ -111,7 +111,34 @@ All examples below use these prefix bindings (specified in [turtle](https://www.
 
 ## Manifest Structure
 
-A manifest is a list (RDF Collection) of tests. Every test has a name (`mf:name`);
+A manifest lists its tests using `mf:entries`, the object of which is an RDF Collection.
+Manifests may have an `mf:include`, the object of which is an RDF Collection of other manifests.
+An included manifest may itself include further manifests.
+An abbreviated example definition from [sparql11/manifest.ttl](sparql11/manifest.ttl) is:
+
+```turtle
+<> a mf:Manifest ;
+     rdfs:label "SPARQL 1.1 tests - engines" ;
+     mf:include (
+          <manifest-sparql11-query.ttl>
+          <manifest-sparql11-update.ttl>
+          <manifest-sparql11-results.ttl>
+     ) .
+```
+
+A manifest may also use `mf:includedSpecifications`, the object of which is an RDF Collection, to point to the specifications it covers.
+The `mf:conformanceRequirement` predicate, the object of which is an RDF Collection, points from a specification to the manifests that test it.
+An example from [sparql11/manifest-all.ttl](sparql11/manifest-all.ttl) is:
+
+```turtle
+<http://www.w3.org/TR/sparql11-results-json/>
+     rdfs:label "SPARQL 1.1 Query Results JSON Format" ;
+     mf:conformanceRequirement (
+          <json-res/manifest.ttl>
+     ) .
+```
+
+Every test has a name (`mf:name`);
 many tests also have a comment (`rdfs:comment`) explaining the purpose of the test.
 The `dawgt:approval` predicate relates a test to its official Working Group status (e.g. `dawgt:Approved`).
 Tests are grouped (via their `rdf:type`) as:
