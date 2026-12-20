@@ -7,16 +7,16 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 <> foaf:primaryTopic <https://github.com/eyereasoner/eyemind> .
 <> foaf:maker <https://github.com/josd> .
 <> dct:title "eyemind W3C RDF EARL report" .
-<> dct:issued "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+<> dct:issued "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://github.com/eyereasoner/eyemind> a doap:Project .
 <https://github.com/eyereasoner/eyemind> a earl:TestSubject .
 <https://github.com/eyereasoner/eyemind> a earl:Software .
-<https://github.com/eyereasoner/eyemind> doap:name "eyemind 0.9.40" .
-<https://github.com/eyereasoner/eyemind> doap:description "eyemind, a dependency-free reasoner for Logic Script in JavaScript, with forward and backward reasoning and checkable proofs, which interoperates with RDF 1.2, Notation3, SPARQL 1.2, SPARQL 1.2 RL and SHACL 1.2. Run against the W3C RDF 1.1 and 1.2 test suites at https://github.com/w3c/rdf-tests commit 3cbb83bd6d325bcddb1e2496037adb770a9cd769 with npm test. An untested case uses what eyemind does not implement." .
+<https://github.com/eyereasoner/eyemind> doap:name "eyemind 1.0.18" .
+<https://github.com/eyereasoner/eyemind> doap:description "eyemind, a dependency-free Logic Script (LS) reasoner in JavaScript with checkable proofs. It reads LS, Logical English (LE), Prolog, Notation3 (N3), SPARQL RL (SRL), Logic Script in JSON-LD, SPARQL and SHACL, and reads and writes RDF as Turtle, TriG, N-Triples, N-Quads, RDF/XML, JSON-LD and Jelly. Run against the W3C RDF 1.1 and 1.2 test suites at https://github.com/w3c/rdf-tests commit ab6f47a1c81b1259d579233ec8be4afd35842e33 with npm test. An untested case uses what eyemind does not implement." .
 <https://github.com/eyereasoner/eyemind> doap:release _:b0 .
-_:b0 doap:name "eyemind 0.9.40" .
-_:b0 doap:revision "0.9.40" .
-_:b0 doap:created "2026-12-01"^^xsd:date .
+_:b0 doap:name "eyemind 1.0.18" .
+_:b0 doap:revision "1.0.18" .
+_:b0 doap:created "2026-12-19"^^xsd:date .
 <https://github.com/eyereasoner/eyemind> doap:homepage <https://eyereasoner.github.io/eyemind/> .
 <https://github.com/eyereasoner/eyemind> doap:repository <https://github.com/eyereasoner/eyemind> .
 <https://github.com/eyereasoner/eyemind> doap:bug-database <https://github.com/eyereasoner/eyemind/issues> .
@@ -39,7 +39,7 @@ _:b1 earl:result _:b2 .
 _:b2 a earl:TestResult .
 _:b2 earl:outcome earl:passed .
 _:b2 earl:info "passed" .
-_:b2 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b2 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-02> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-02> dct:title "N-Quads-12 - object triple term, no whitespace" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-02> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -52,7 +52,7 @@ _:b3 earl:result _:b4 .
 _:b4 a earl:TestResult .
 _:b4 earl:outcome earl:passed .
 _:b4 earl:info "passed" .
-_:b4 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b4 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-03> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-03> dct:title "N-Quads-12 - Nested, no whitespace" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-03> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -65,7 +65,7 @@ _:b5 earl:result _:b6 .
 _:b6 a earl:TestResult .
 _:b6 earl:outcome earl:passed .
 _:b6 earl:info "passed" .
-_:b6 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b6 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-1> dct:title "N-Quads-12 - Blank node subject" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -78,7 +78,7 @@ _:b7 earl:result _:b8 .
 _:b8 a earl:TestResult .
 _:b8 earl:outcome earl:passed .
 _:b8 earl:info "passed" .
-_:b8 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b8 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-1> dct:title "N-Quads-12 - Nested object term" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -91,7 +91,7 @@ _:b9 earl:result _:b10 .
 _:b10 a earl:TestResult .
 _:b10 earl:outcome earl:passed .
 _:b10 earl:info "passed" .
-_:b10 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b10 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-1> dct:title "N-Quads literal with base direction ltr" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -104,7 +104,7 @@ _:b11 earl:result _:b12 .
 _:b12 a earl:TestResult .
 _:b12 earl:outcome earl:passed .
 _:b12 earl:info "passed" .
-_:b12 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b12 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-2> dct:title "N-Quads literal with base direction rtl" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -117,7 +117,7 @@ _:b13 earl:result _:b14 .
 _:b14 a earl:TestResult .
 _:b14 earl:outcome earl:passed .
 _:b14 earl:info "passed" .
-_:b14 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b14 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-01> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-01> dct:title "N-Quads-12 - Bad - reified triple as predicate" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-01> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -130,7 +130,7 @@ _:b15 earl:result _:b16 .
 _:b16 a earl:TestResult .
 _:b16 earl:outcome earl:passed .
 _:b16 earl:info "passed" .
-_:b16 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b16 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-02> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-02> dct:title "N-Quads-12 - Bad - reified triple, literal subject" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-02> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -143,7 +143,7 @@ _:b17 earl:result _:b18 .
 _:b18 a earl:TestResult .
 _:b18 earl:outcome earl:passed .
 _:b18 earl:info "passed" .
-_:b18 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b18 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-03> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-03> dct:title "N-Quads-12 - Bad - reified triple, literal predicate" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-03> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -156,7 +156,7 @@ _:b19 earl:result _:b20 .
 _:b20 a earl:TestResult .
 _:b20 earl:outcome earl:passed .
 _:b20 earl:info "passed" .
-_:b20 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b20 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-04> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-04> dct:title "N-Quads-12 - Bad - reified triple, blank node predicate" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-04> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -169,7 +169,7 @@ _:b21 earl:result _:b22 .
 _:b22 a earl:TestResult .
 _:b22 earl:outcome earl:passed .
 _:b22 earl:info "passed" .
-_:b22 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b22 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-05> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-05> dct:title "N-Quads-12 - Bad - triple term as predicate" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-05> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -182,7 +182,7 @@ _:b23 earl:result _:b24 .
 _:b24 a earl:TestResult .
 _:b24 earl:outcome earl:passed .
 _:b24 earl:info "passed" .
-_:b24 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b24 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-06> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-06> dct:title "N-Quads-12 - Bad - triple term, literal subject" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-06> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -195,7 +195,7 @@ _:b25 earl:result _:b26 .
 _:b26 a earl:TestResult .
 _:b26 earl:outcome earl:passed .
 _:b26 earl:info "passed" .
-_:b26 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b26 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-07> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-07> dct:title "N-Quads-12 - Bad - triple term, literal predicate" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-07> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -208,7 +208,7 @@ _:b27 earl:result _:b28 .
 _:b28 a earl:TestResult .
 _:b28 earl:outcome earl:passed .
 _:b28 earl:info "passed" .
-_:b28 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b28 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-08> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-08> dct:title "N-Quads-12 - Bad - triple term, blank node predicate" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-08> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -221,7 +221,7 @@ _:b29 earl:result _:b30 .
 _:b30 a earl:TestResult .
 _:b30 earl:outcome earl:passed .
 _:b30 earl:info "passed" .
-_:b30 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b30 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-09> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-09> dct:title "N-Quads-12 - Bad - reified triple object" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-09> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -234,7 +234,7 @@ _:b31 earl:result _:b32 .
 _:b32 a earl:TestResult .
 _:b32 earl:outcome earl:passed .
 _:b32 earl:info "passed" .
-_:b32 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b32 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-10> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-10> dct:title "N-Quads-12 - Bad - triple term as subject" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-10> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -247,7 +247,7 @@ _:b33 earl:result _:b34 .
 _:b34 a earl:TestResult .
 _:b34 earl:outcome earl:passed .
 _:b34 earl:info "passed" .
-_:b34 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b34 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-1> dct:title "N-Quads-12 - Bad - subject reified triple" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -260,7 +260,7 @@ _:b35 earl:result _:b36 .
 _:b36 a earl:TestResult .
 _:b36 earl:outcome earl:passed .
 _:b36 earl:info "passed" .
-_:b36 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b36 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-2> dct:title "N-Quads-12 - Bad - object reified triple" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -273,7 +273,7 @@ _:b37 earl:result _:b38 .
 _:b38 a earl:TestResult .
 _:b38 earl:outcome earl:passed .
 _:b38 earl:info "passed" .
-_:b38 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b38 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-3> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-3> dct:title "N-Quads-12 - Bad - subject and object reified triples" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-3> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -286,7 +286,7 @@ _:b39 earl:result _:b40 .
 _:b40 a earl:TestResult .
 _:b40 earl:outcome earl:passed .
 _:b40 earl:info "passed" .
-_:b40 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b40 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-4> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-4> dct:title "N-Quads-12 - Bad - predicate reified triple" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-4> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -299,7 +299,7 @@ _:b41 earl:result _:b42 .
 _:b42 a earl:TestResult .
 _:b42 earl:outcome earl:passed .
 _:b42 earl:info "passed" .
-_:b42 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b42 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-iri-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-iri-1> dct:title "N-Quads - Bad - invalid IRI" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-iri-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -312,7 +312,7 @@ _:b43 earl:result _:b44 .
 _:b44 a earl:TestResult .
 _:b44 earl:outcome earl:passed .
 _:b44 earl:info "passed" .
-_:b44 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b44 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-1> dct:title "N-Quads-12 - Bad - annotated triple, blank node subject" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -325,7 +325,7 @@ _:b45 earl:result _:b46 .
 _:b46 a earl:TestResult .
 _:b46 earl:outcome earl:passed .
 _:b46 earl:info "passed" .
-_:b46 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b46 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-2> dct:title "N-Quads-12 - Bad - annotated triple, blank node object" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -338,7 +338,7 @@ _:b47 earl:result _:b48 .
 _:b48 a earl:TestResult .
 _:b48 earl:outcome earl:passed .
 _:b48 earl:info "passed" .
-_:b48 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b48 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-1> dct:title "N-Quads-12 - Bad - annotated triple, nested subject term" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -351,7 +351,7 @@ _:b49 earl:result _:b50 .
 _:b50 a earl:TestResult .
 _:b50 earl:outcome earl:passed .
 _:b50 earl:info "passed" .
-_:b50 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b50 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-2> dct:title "N-Quads-12 - Bad - annotated triple, nested object term" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -364,7 +364,7 @@ _:b51 earl:result _:b52 .
 _:b52 a earl:TestResult .
 _:b52 earl:outcome earl:passed .
 _:b52 earl:info "passed" .
-_:b52 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b52 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-1> dct:title "N-Quads literal- Bad - undefined base direction" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -377,7 +377,7 @@ _:b53 earl:result _:b54 .
 _:b54 a earl:TestResult .
 _:b54 earl:outcome earl:passed .
 _:b54 earl:info "passed" .
-_:b54 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b54 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-2> dct:title "N-Quads literal- Bad - upper case LTR" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -390,7 +390,7 @@ _:b55 earl:result _:b56 .
 _:b56 a earl:TestResult .
 _:b56 earl:outcome earl:passed .
 _:b56 earl:info "passed" .
-_:b56 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b56 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-3> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-3> dct:title "N-Quads - Bad - literal with missing language tag" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-3> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -403,7 +403,7 @@ _:b57 earl:result _:b58 .
 _:b58 a earl:TestResult .
 _:b58 earl:outcome earl:passed .
 _:b58 earl:info "passed" .
-_:b58 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b58 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-4> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-4> dct:title "N-Quads - Bad - literal with bad language tag" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-4> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -416,7 +416,7 @@ _:b59 earl:result _:b60 .
 _:b60 a earl:TestResult .
 _:b60 earl:outcome earl:passed .
 _:b60 earl:info "passed" .
-_:b60 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b60 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-5> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-5> dct:title "N-Quads - Bad - literal with missing language tag and direction" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-5> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/manifest.ttl> .
@@ -429,4 +429,537 @@ _:b61 earl:result _:b62 .
 _:b62 a earl:TestResult .
 _:b62 earl:outcome earl:passed .
 _:b62 earl:info "passed" .
-_:b62 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b62 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#comment_following_triple> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#comment_following_triple> dct:title "C14N comment_following_triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#comment_following_triple> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b63 a earl:Assertion .
+_:b63 earl:assertedBy <https://github.com/josd> .
+_:b63 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b63 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#comment_following_triple> .
+_:b63 earl:mode earl:automatic .
+_:b63 earl:result _:b64 .
+_:b64 a earl:TestResult .
+_:b64 earl:outcome earl:passed .
+_:b64 earl:info "passed" .
+_:b64 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-01> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-01> dct:title "C14N extra_whitespace-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-01> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b65 a earl:Assertion .
+_:b65 earl:assertedBy <https://github.com/josd> .
+_:b65 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b65 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-01> .
+_:b65 earl:mode earl:automatic .
+_:b65 earl:result _:b66 .
+_:b66 a earl:TestResult .
+_:b66 earl:outcome earl:passed .
+_:b66 earl:info "passed" .
+_:b66 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-02> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-02> dct:title "C14N extra_whitespace-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-02> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b67 a earl:Assertion .
+_:b67 earl:assertedBy <https://github.com/josd> .
+_:b67 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b67 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-02> .
+_:b67 earl:mode earl:automatic .
+_:b67 earl:result _:b68 .
+_:b68 a earl:TestResult .
+_:b68 earl:outcome earl:passed .
+_:b68 earl:info "passed" .
+_:b68 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-03> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-03> dct:title "C14N extra_whitespace-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-03> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b69 a earl:Assertion .
+_:b69 earl:assertedBy <https://github.com/josd> .
+_:b69 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b69 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-03> .
+_:b69 earl:mode earl:automatic .
+_:b69 earl:result _:b70 .
+_:b70 a earl:TestResult .
+_:b70 earl:outcome earl:passed .
+_:b70 earl:info "passed" .
+_:b70 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-04> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-04> dct:title "C14N extra_whitespace-04" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-04> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b71 a earl:Assertion .
+_:b71 earl:assertedBy <https://github.com/josd> .
+_:b71 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b71 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#extra_whitespace-04> .
+_:b71 earl:mode earl:automatic .
+_:b71 earl:result _:b72 .
+_:b72 a earl:TestResult .
+_:b72 earl:outcome earl:passed .
+_:b72 earl:info "passed" .
+_:b72 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#langtagged_string> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#langtagged_string> dct:title "C14N langtagged_string" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#langtagged_string> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b73 a earl:Assertion .
+_:b73 earl:assertedBy <https://github.com/josd> .
+_:b73 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b73 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#langtagged_string> .
+_:b73 earl:mode earl:automatic .
+_:b73 earl:result _:b74 .
+_:b74 a earl:TestResult .
+_:b74 earl:outcome earl:passed .
+_:b74 earl:info "passed" .
+_:b74 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#dirlangtagged_string> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#dirlangtagged_string> dct:title "C14N literal with base direction ltr" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#dirlangtagged_string> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b75 a earl:Assertion .
+_:b75 earl:assertedBy <https://github.com/josd> .
+_:b75 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b75 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#dirlangtagged_string> .
+_:b75 earl:mode earl:automatic .
+_:b75 earl:result _:b76 .
+_:b76 a earl:TestResult .
+_:b76 earl:outcome earl:passed .
+_:b76 earl:info "passed" .
+_:b76 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_all_controls> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_all_controls> dct:title "C14N literal_all_controls" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_all_controls> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b77 a earl:Assertion .
+_:b77 earl:assertedBy <https://github.com/josd> .
+_:b77 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b77 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_all_controls> .
+_:b77 earl:mode earl:automatic .
+_:b77 earl:result _:b78 .
+_:b78 a earl:TestResult .
+_:b78 earl:outcome earl:passed .
+_:b78 earl:info "passed" .
+_:b78 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_all_punctuation> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_all_punctuation> dct:title "C14N literal_all_punctuation" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_all_punctuation> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b79 a earl:Assertion .
+_:b79 earl:assertedBy <https://github.com/josd> .
+_:b79 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b79 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_all_punctuation> .
+_:b79 earl:mode earl:automatic .
+_:b79 earl:result _:b80 .
+_:b80 a earl:TestResult .
+_:b80 earl:outcome earl:passed .
+_:b80 earl:info "passed" .
+_:b80 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_ascii_boundaries> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_ascii_boundaries> dct:title "C14N literal_ascii_boundaries" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_ascii_boundaries> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b81 a earl:Assertion .
+_:b81 earl:assertedBy <https://github.com/josd> .
+_:b81 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b81 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_ascii_boundaries> .
+_:b81 earl:mode earl:automatic .
+_:b81 earl:result _:b82 .
+_:b82 a earl:TestResult .
+_:b82 earl:outcome earl:passed .
+_:b82 earl:info "passed" .
+_:b82 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_2_dquotes> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_2_dquotes> dct:title "C14N literal_with_2_dquotes" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_2_dquotes> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b83 a earl:Assertion .
+_:b83 earl:assertedBy <https://github.com/josd> .
+_:b83 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b83 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_2_dquotes> .
+_:b83 earl:mode earl:automatic .
+_:b83 earl:result _:b84 .
+_:b84 a earl:TestResult .
+_:b84 earl:outcome earl:passed .
+_:b84 earl:info "passed" .
+_:b84 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_2_squotes> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_2_squotes> dct:title "C14N literal_with_2_squotes" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_2_squotes> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b85 a earl:Assertion .
+_:b85 earl:assertedBy <https://github.com/josd> .
+_:b85 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b85 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_2_squotes> .
+_:b85 earl:mode earl:automatic .
+_:b85 earl:result _:b86 .
+_:b86 a earl:TestResult .
+_:b86 earl:outcome earl:passed .
+_:b86 earl:info "passed" .
+_:b86 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_BACKSPACE> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_BACKSPACE> dct:title "C14N literal_with_BACKSPACE" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_BACKSPACE> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b87 a earl:Assertion .
+_:b87 earl:assertedBy <https://github.com/josd> .
+_:b87 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b87 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_BACKSPACE> .
+_:b87 earl:mode earl:automatic .
+_:b87 earl:result _:b88 .
+_:b88 a earl:TestResult .
+_:b88 earl:outcome earl:passed .
+_:b88 earl:info "passed" .
+_:b88 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_CARRIAGE_RETURN> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_CARRIAGE_RETURN> dct:title "C14N literal_with_CARRIAGE_RETURN" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_CARRIAGE_RETURN> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b89 a earl:Assertion .
+_:b89 earl:assertedBy <https://github.com/josd> .
+_:b89 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b89 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_CARRIAGE_RETURN> .
+_:b89 earl:mode earl:automatic .
+_:b89 earl:result _:b90 .
+_:b90 a earl:TestResult .
+_:b90 earl:outcome earl:passed .
+_:b90 earl:info "passed" .
+_:b90 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_CHARACTER_TABULATION> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_CHARACTER_TABULATION> dct:title "C14N literal_with_CHARACTER_TABULATION" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_CHARACTER_TABULATION> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b91 a earl:Assertion .
+_:b91 earl:assertedBy <https://github.com/josd> .
+_:b91 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b91 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_CHARACTER_TABULATION> .
+_:b91 earl:mode earl:automatic .
+_:b91 earl:result _:b92 .
+_:b92 a earl:TestResult .
+_:b92 earl:outcome earl:passed .
+_:b92 earl:info "passed" .
+_:b92 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_dquote> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_dquote> dct:title "C14N literal_with_dquote" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_dquote> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b93 a earl:Assertion .
+_:b93 earl:assertedBy <https://github.com/josd> .
+_:b93 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b93 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_dquote> .
+_:b93 earl:mode earl:automatic .
+_:b93 earl:result _:b94 .
+_:b94 a earl:TestResult .
+_:b94 earl:outcome earl:passed .
+_:b94 earl:info "passed" .
+_:b94 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_FORM_FEED> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_FORM_FEED> dct:title "C14N literal_with_FORM_FEED" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_FORM_FEED> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b95 a earl:Assertion .
+_:b95 earl:assertedBy <https://github.com/josd> .
+_:b95 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b95 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_FORM_FEED> .
+_:b95 earl:mode earl:automatic .
+_:b95 earl:result _:b96 .
+_:b96 a earl:TestResult .
+_:b96 earl:outcome earl:passed .
+_:b96 earl:info "passed" .
+_:b96 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_LINE_FEED> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_LINE_FEED> dct:title "C14N literal_with_LINE_FEED" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_LINE_FEED> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b97 a earl:Assertion .
+_:b97 earl:assertedBy <https://github.com/josd> .
+_:b97 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b97 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_LINE_FEED> .
+_:b97 earl:mode earl:automatic .
+_:b97 earl:result _:b98 .
+_:b98 a earl:TestResult .
+_:b98 earl:outcome earl:passed .
+_:b98 earl:info "passed" .
+_:b98 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_numeric_escape4> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_numeric_escape4> dct:title "C14N literal_with_numeric_escape4" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_numeric_escape4> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b99 a earl:Assertion .
+_:b99 earl:assertedBy <https://github.com/josd> .
+_:b99 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b99 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_numeric_escape4> .
+_:b99 earl:mode earl:automatic .
+_:b99 earl:result _:b100 .
+_:b100 a earl:TestResult .
+_:b100 earl:outcome earl:passed .
+_:b100 earl:info "passed" .
+_:b100 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_numeric_escape8> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_numeric_escape8> dct:title "C14N literal_with_numeric_escape8" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_numeric_escape8> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b101 a earl:Assertion .
+_:b101 earl:assertedBy <https://github.com/josd> .
+_:b101 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b101 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_numeric_escape8> .
+_:b101 earl:mode earl:automatic .
+_:b101 earl:result _:b102 .
+_:b102 a earl:TestResult .
+_:b102 earl:outcome earl:passed .
+_:b102 earl:info "passed" .
+_:b102 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_REVERSE_SOLIDUS> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_REVERSE_SOLIDUS> dct:title "C14N literal_with_REVERSE_SOLIDUS" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_REVERSE_SOLIDUS> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b103 a earl:Assertion .
+_:b103 earl:assertedBy <https://github.com/josd> .
+_:b103 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b103 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_REVERSE_SOLIDUS> .
+_:b103 earl:mode earl:automatic .
+_:b103 earl:result _:b104 .
+_:b104 a earl:TestResult .
+_:b104 earl:outcome earl:passed .
+_:b104 earl:info "passed" .
+_:b104 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_REVERSE_SOLIDUS2> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_REVERSE_SOLIDUS2> dct:title "C14N literal_with_REVERSE_SOLIDUS2" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_REVERSE_SOLIDUS2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b105 a earl:Assertion .
+_:b105 earl:assertedBy <https://github.com/josd> .
+_:b105 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b105 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_REVERSE_SOLIDUS2> .
+_:b105 earl:mode earl:automatic .
+_:b105 earl:result _:b106 .
+_:b106 a earl:TestResult .
+_:b106 earl:outcome earl:passed .
+_:b106 earl:info "passed" .
+_:b106 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_squote> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_squote> dct:title "C14N literal_with_squote" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_squote> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b107 a earl:Assertion .
+_:b107 earl:assertedBy <https://github.com/josd> .
+_:b107 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b107 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_squote> .
+_:b107 earl:mode earl:automatic .
+_:b107 earl:result _:b108 .
+_:b108 a earl:TestResult .
+_:b108 earl:outcome earl:passed .
+_:b108 earl:info "passed" .
+_:b108 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_string_dt> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_string_dt> dct:title "C14N literal_with_string_dt" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_string_dt> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b109 a earl:Assertion .
+_:b109 earl:assertedBy <https://github.com/josd> .
+_:b109 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b109 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_string_dt> .
+_:b109 earl:mode earl:automatic .
+_:b109 earl:result _:b110 .
+_:b110 a earl:TestResult .
+_:b110 earl:outcome earl:passed .
+_:b110 earl:info "passed" .
+_:b110 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_extra_whitespace> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_extra_whitespace> dct:title "C14N literal_with_extra_whitespace" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_extra_whitespace> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b111 a earl:Assertion .
+_:b111 earl:assertedBy <https://github.com/josd> .
+_:b111 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b111 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_extra_whitespace> .
+_:b111 earl:mode earl:automatic .
+_:b111 earl:result _:b112 .
+_:b112 a earl:TestResult .
+_:b112 earl:outcome earl:passed .
+_:b112 earl:info "passed" .
+_:b112 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_UTF8_boundaries> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_UTF8_boundaries> dct:title "C14N literal_with_UTF8_boundaries" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_UTF8_boundaries> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b113 a earl:Assertion .
+_:b113 earl:assertedBy <https://github.com/josd> .
+_:b113 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b113 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_with_UTF8_boundaries> .
+_:b113 earl:mode earl:automatic .
+_:b113 earl:result _:b114 .
+_:b114 a earl:TestResult .
+_:b114 earl:outcome earl:passed .
+_:b114 earl:info "passed" .
+_:b114 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#minimal_whitespace-01> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#minimal_whitespace-01> dct:title "C14N minimal_whitespace-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#minimal_whitespace-01> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b115 a earl:Assertion .
+_:b115 earl:assertedBy <https://github.com/josd> .
+_:b115 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b115 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#minimal_whitespace-01> .
+_:b115 earl:mode earl:automatic .
+_:b115 earl:result _:b116 .
+_:b116 a earl:TestResult .
+_:b116 earl:outcome earl:passed .
+_:b116 earl:info "passed" .
+_:b116 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#minimal_whitespace-02> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#minimal_whitespace-02> dct:title "C14N minimal_whitespace-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#minimal_whitespace-02> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b117 a earl:Assertion .
+_:b117 earl:assertedBy <https://github.com/josd> .
+_:b117 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b117 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#minimal_whitespace-02> .
+_:b117 earl:mode earl:automatic .
+_:b117 earl:result _:b118 .
+_:b118 a earl:TestResult .
+_:b118 earl:outcome earl:passed .
+_:b118 earl:info "passed" .
+_:b118 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-01> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-01> dct:title "C14N triple-term-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-01> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b119 a earl:Assertion .
+_:b119 earl:assertedBy <https://github.com/josd> .
+_:b119 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b119 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-01> .
+_:b119 earl:mode earl:automatic .
+_:b119 earl:result _:b120 .
+_:b120 a earl:TestResult .
+_:b120 earl:outcome earl:passed .
+_:b120 earl:info "passed" .
+_:b120 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-02> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-02> dct:title "C14N triple-term-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-02> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b121 a earl:Assertion .
+_:b121 earl:assertedBy <https://github.com/josd> .
+_:b121 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b121 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-02> .
+_:b121 earl:mode earl:automatic .
+_:b121 earl:result _:b122 .
+_:b122 a earl:TestResult .
+_:b122 earl:outcome earl:passed .
+_:b122 earl:info "passed" .
+_:b122 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-03> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-03> dct:title "C14N triple-term-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-03> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b123 a earl:Assertion .
+_:b123 earl:assertedBy <https://github.com/josd> .
+_:b123 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b123 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-03> .
+_:b123 earl:mode earl:automatic .
+_:b123 earl:result _:b124 .
+_:b124 a earl:TestResult .
+_:b124 earl:outcome earl:passed .
+_:b124 earl:info "passed" .
+_:b124 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-04> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-04> dct:title "C14N triple-term-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-04> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b125 a earl:Assertion .
+_:b125 earl:assertedBy <https://github.com/josd> .
+_:b125 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b125 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#triple-term-04> .
+_:b125 earl:mode earl:automatic .
+_:b125 earl:result _:b126 .
+_:b126 a earl:TestResult .
+_:b126 earl:outcome earl:passed .
+_:b126 earl:info "passed" .
+_:b126 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-01> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-01> dct:title "C14N nq-syntax-uri-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-01> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b127 a earl:Assertion .
+_:b127 earl:assertedBy <https://github.com/josd> .
+_:b127 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b127 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-01> .
+_:b127 earl:mode earl:automatic .
+_:b127 earl:result _:b128 .
+_:b128 a earl:TestResult .
+_:b128 earl:outcome earl:passed .
+_:b128 earl:info "passed" .
+_:b128 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-02> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-02> dct:title "C14N nq-syntax-uri-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-02> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b129 a earl:Assertion .
+_:b129 earl:assertedBy <https://github.com/josd> .
+_:b129 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b129 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-02> .
+_:b129 earl:mode earl:automatic .
+_:b129 earl:result _:b130 .
+_:b130 a earl:TestResult .
+_:b130 earl:outcome earl:passed .
+_:b130 earl:info "passed" .
+_:b130 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-03> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-03> dct:title "C14N nq-syntax-uri-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-03> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b131 a earl:Assertion .
+_:b131 earl:assertedBy <https://github.com/josd> .
+_:b131 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b131 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-03> .
+_:b131 earl:mode earl:automatic .
+_:b131 earl:result _:b132 .
+_:b132 a earl:TestResult .
+_:b132 earl:outcome earl:passed .
+_:b132 earl:info "passed" .
+_:b132 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-04> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-04> dct:title "C14N nq-syntax-uri-04" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-04> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b133 a earl:Assertion .
+_:b133 earl:assertedBy <https://github.com/josd> .
+_:b133 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b133 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-uri-04> .
+_:b133 earl:mode earl:automatic .
+_:b133 earl:result _:b134 .
+_:b134 a earl:TestResult .
+_:b134 earl:outcome earl:passed .
+_:b134 earl:info "passed" .
+_:b134 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-01> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-01> dct:title "C14N nq-syntax-str-esc-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-01> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b135 a earl:Assertion .
+_:b135 earl:assertedBy <https://github.com/josd> .
+_:b135 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b135 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-01> .
+_:b135 earl:mode earl:automatic .
+_:b135 earl:result _:b136 .
+_:b136 a earl:TestResult .
+_:b136 earl:outcome earl:passed .
+_:b136 earl:info "passed" .
+_:b136 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-02> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-02> dct:title "C14N nq-syntax-str-esc-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-02> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b137 a earl:Assertion .
+_:b137 earl:assertedBy <https://github.com/josd> .
+_:b137 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b137 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-02> .
+_:b137 earl:mode earl:automatic .
+_:b137 earl:result _:b138 .
+_:b138 a earl:TestResult .
+_:b138 earl:outcome earl:passed .
+_:b138 earl:info "passed" .
+_:b138 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-03> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-03> dct:title "C14N nq-syntax-str-esc-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-03> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b139 a earl:Assertion .
+_:b139 earl:assertedBy <https://github.com/josd> .
+_:b139 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b139 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#nq-syntax-str-esc-03> .
+_:b139 earl:mode earl:automatic .
+_:b139 earl:result _:b140 .
+_:b140 a earl:TestResult .
+_:b140 earl:outcome earl:passed .
+_:b140 earl:info "passed" .
+_:b140 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_needing_uchar_escaping-01> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_needing_uchar_escaping-01> dct:title "C14N literal_needing_uchar_escaping-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_needing_uchar_escaping-01> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b141 a earl:Assertion .
+_:b141 earl:assertedBy <https://github.com/josd> .
+_:b141 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b141 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_needing_uchar_escaping-01> .
+_:b141 earl:mode earl:automatic .
+_:b141 earl:result _:b142 .
+_:b142 a earl:TestResult .
+_:b142 earl:outcome earl:passed .
+_:b142 earl:info "passed" .
+_:b142 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_needing_uchar_escaping-02> a earl:TestCase .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_needing_uchar_escaping-02> dct:title "C14N literal_needing_uchar_escaping-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_needing_uchar_escaping-02> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n/manifest.ttl> .
+_:b143 a earl:Assertion .
+_:b143 earl:assertedBy <https://github.com/josd> .
+_:b143 earl:subject <https://github.com/eyereasoner/eyemind> .
+_:b143 earl:test <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/c14n#literal_needing_uchar_escaping-02> .
+_:b143 earl:mode earl:automatic .
+_:b143 earl:result _:b144 .
+_:b144 a earl:TestResult .
+_:b144 earl:outcome earl:passed .
+_:b144 earl:info "passed" .
+_:b144 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
