@@ -7,16 +7,16 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 <> foaf:primaryTopic <https://github.com/eyereasoner/eyemind> .
 <> foaf:maker <https://github.com/josd> .
 <> dct:title "eyemind W3C RDF EARL report" .
-<> dct:issued "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+<> dct:issued "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://github.com/eyereasoner/eyemind> a doap:Project .
 <https://github.com/eyereasoner/eyemind> a earl:TestSubject .
 <https://github.com/eyereasoner/eyemind> a earl:Software .
-<https://github.com/eyereasoner/eyemind> doap:name "eyemind 0.9.40" .
-<https://github.com/eyereasoner/eyemind> doap:description "eyemind, a dependency-free reasoner for Logic Script in JavaScript, with forward and backward reasoning and checkable proofs, which interoperates with RDF 1.2, Notation3, SPARQL 1.2, SPARQL 1.2 RL and SHACL 1.2. Run against the W3C RDF 1.1 and 1.2 test suites at https://github.com/w3c/rdf-tests commit 3cbb83bd6d325bcddb1e2496037adb770a9cd769 with npm test. An untested case uses what eyemind does not implement." .
+<https://github.com/eyereasoner/eyemind> doap:name "eyemind 1.0.18" .
+<https://github.com/eyereasoner/eyemind> doap:description "eyemind, a dependency-free Logic Script (LS) reasoner in JavaScript with checkable proofs. It reads LS, Logical English (LE), Prolog, Notation3 (N3), SPARQL RL (SRL), Logic Script in JSON-LD, SPARQL and SHACL, and reads and writes RDF as Turtle, TriG, N-Triples, N-Quads, RDF/XML, JSON-LD and Jelly. Run against the W3C RDF 1.1 and 1.2 test suites at https://github.com/w3c/rdf-tests commit ab6f47a1c81b1259d579233ec8be4afd35842e33 with npm test. An untested case uses what eyemind does not implement." .
 <https://github.com/eyereasoner/eyemind> doap:release _:b0 .
-_:b0 doap:name "eyemind 0.9.40" .
-_:b0 doap:revision "0.9.40" .
-_:b0 doap:created "2026-12-01"^^xsd:date .
+_:b0 doap:name "eyemind 1.0.18" .
+_:b0 doap:revision "1.0.18" .
+_:b0 doap:created "2026-12-19"^^xsd:date .
 <https://github.com/eyereasoner/eyemind> doap:homepage <https://eyereasoner.github.io/eyemind/> .
 <https://github.com/eyereasoner/eyemind> doap:repository <https://github.com/eyereasoner/eyemind> .
 <https://github.com/eyereasoner/eyemind> doap:bug-database <https://github.com/eyereasoner/eyemind/issues> .
@@ -39,7 +39,7 @@ _:b1 earl:result _:b2 .
 _:b2 a earl:TestResult .
 _:b2 earl:outcome earl:passed .
 _:b2 earl:info "passed" .
-_:b2 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b2 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-02> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-02> dct:title "TriG 1.2 - object reification" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-02> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -52,7 +52,7 @@ _:b3 earl:result _:b4 .
 _:b4 a earl:TestResult .
 _:b4 earl:outcome earl:passed .
 _:b4 earl:info "passed" .
-_:b4 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b4 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-03> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-03> dct:title "TriG 1.2 - subject reification with identifier" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-03> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -65,7 +65,7 @@ _:b5 earl:result _:b6 .
 _:b6 a earl:TestResult .
 _:b6 earl:outcome earl:passed .
 _:b6 earl:info "passed" .
-_:b6 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b6 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-04> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-04> dct:title "TriG 1.2 - object reification with identifier" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-04> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -78,7 +78,7 @@ _:b7 earl:result _:b8 .
 _:b8 a earl:TestResult .
 _:b8 earl:outcome earl:passed .
 _:b8 earl:info "passed" .
-_:b8 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b8 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-05> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-05> dct:title "TriG 1.2 - subject reification with bnode identifier" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-05> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -91,7 +91,7 @@ _:b9 earl:result _:b10 .
 _:b10 a earl:TestResult .
 _:b10 earl:outcome earl:passed .
 _:b10 earl:info "passed" .
-_:b10 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b10 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-06> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-06> dct:title "TriG 1.2 - object reification with bnode identifier" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-06> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -104,7 +104,7 @@ _:b11 earl:result _:b12 .
 _:b12 a earl:TestResult .
 _:b12 earl:outcome earl:passed .
 _:b12 earl:info "passed" .
-_:b12 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b12 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-07> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-07> dct:title "TriG 1.2 - subject reification with empty identifier" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-07> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -117,7 +117,7 @@ _:b13 earl:result _:b14 .
 _:b14 a earl:TestResult .
 _:b14 earl:outcome earl:passed .
 _:b14 earl:info "passed" .
-_:b14 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b14 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-08> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-08> dct:title "TriG 1.2 - object reification with empty identifier" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-rt-08> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -130,7 +130,7 @@ _:b15 earl:result _:b16 .
 _:b16 a earl:TestResult .
 _:b16 earl:outcome earl:passed .
 _:b16 earl:info "passed" .
-_:b16 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b16 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-1> dct:title "TriG 1.2 - blank node label" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -143,7 +143,7 @@ _:b17 earl:result _:b18 .
 _:b18 a earl:TestResult .
 _:b18 earl:outcome earl:passed .
 _:b18 earl:info "passed" .
-_:b18 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b18 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-2> dct:title "TriG 1.2 - blank node labels" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-bnode-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -156,7 +156,7 @@ _:b19 earl:result _:b20 .
 _:b20 a earl:TestResult .
 _:b20 earl:outcome earl:passed .
 _:b20 earl:info "passed" .
-_:b20 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b20 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-01> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-01> dct:title "TriG 1.2 - Annotation form" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-01> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -169,7 +169,7 @@ _:b21 earl:result _:b22 .
 _:b22 a earl:TestResult .
 _:b22 earl:outcome earl:passed .
 _:b22 earl:info "passed" .
-_:b22 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b22 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-02> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-02> dct:title "TriG 1.2 - Annotation example" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-02> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -182,7 +182,7 @@ _:b23 earl:result _:b24 .
 _:b24 a earl:TestResult .
 _:b24 earl:outcome earl:passed .
 _:b24 earl:info "passed" .
-_:b24 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b24 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-03> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-03> dct:title "TriG 1.2 - Annotation - predicate and object lists" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-03> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -195,7 +195,7 @@ _:b25 earl:result _:b26 .
 _:b26 a earl:TestResult .
 _:b26 earl:outcome earl:passed .
 _:b26 earl:info "passed" .
-_:b26 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b26 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-04> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-04> dct:title "TriG 1.2 - Annotation - nested" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-04> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -208,7 +208,7 @@ _:b27 earl:result _:b28 .
 _:b28 a earl:TestResult .
 _:b28 earl:outcome earl:passed .
 _:b28 earl:info "passed" .
-_:b28 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b28 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-05> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-05> dct:title "TriG 1.2 - Annotation object list" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-05> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -221,7 +221,7 @@ _:b29 earl:result _:b30 .
 _:b30 a earl:TestResult .
 _:b30 earl:outcome earl:passed .
 _:b30 earl:info "passed" .
-_:b30 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b30 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-06> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-06> dct:title "TriG 1.2 - Annotation with identifier" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-06> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -234,7 +234,7 @@ _:b31 earl:result _:b32 .
 _:b32 a earl:TestResult .
 _:b32 earl:outcome earl:passed .
 _:b32 earl:info "passed" .
-_:b32 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b32 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-07> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-07> dct:title "TriG 1.2 - Different annotations have different default identifiers" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-07> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -247,7 +247,7 @@ _:b33 earl:result _:b34 .
 _:b34 a earl:TestResult .
 _:b34 earl:outcome earl:passed .
 _:b34 earl:info "passed" .
-_:b34 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b34 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-08> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-08> dct:title "TriG 1.2 - Annotation form with explicit identifier" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-08> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -260,7 +260,7 @@ _:b35 earl:result _:b36 .
 _:b36 a earl:TestResult .
 _:b36 earl:outcome earl:passed .
 _:b36 earl:info "passed" .
-_:b36 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b36 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-09> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-09> dct:title "TriG 1.2 - Annotation form with multiple reifiers" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-09> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -273,7 +273,7 @@ _:b37 earl:result _:b38 .
 _:b38 a earl:TestResult .
 _:b38 earl:outcome earl:passed .
 _:b38 earl:info "passed" .
-_:b38 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b38 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-10> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-10> dct:title "TriG 1.2 - Annotation form with multiple annotation blocks" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-10> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -286,7 +286,7 @@ _:b39 earl:result _:b40 .
 _:b40 a earl:TestResult .
 _:b40 earl:outcome earl:passed .
 _:b40 earl:info "passed" .
-_:b40 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b40 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-11> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-11> dct:title "TriG 1.2 - Annotation form with annotation block followed by reifier" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-11> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -299,7 +299,7 @@ _:b41 earl:result _:b42 .
 _:b42 a earl:TestResult .
 _:b42 earl:outcome earl:passed .
 _:b42 earl:info "passed" .
-_:b42 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b42 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-12> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-12> dct:title "TriG 1.2 - Annotation form with alternating reifiers and annotation blocks" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-12> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -312,7 +312,7 @@ _:b43 earl:result _:b44 .
 _:b44 a earl:TestResult .
 _:b44 earl:outcome earl:passed .
 _:b44 earl:info "passed" .
-_:b44 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b44 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-13> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-13> dct:title "TriG 1.2 - Annotation form with IRI reifier" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-annotation-13> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -325,7 +325,7 @@ _:b45 earl:result _:b46 .
 _:b46 a earl:TestResult .
 _:b46 earl:outcome earl:passed .
 _:b46 earl:info "passed" .
-_:b46 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b46 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-01> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-01> dct:title "TriG 1.2 - Annotation with reified triples" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-01> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -338,7 +338,7 @@ _:b47 earl:result _:b48 .
 _:b48 a earl:TestResult .
 _:b48 earl:outcome earl:passed .
 _:b48 earl:info "passed" .
-_:b48 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b48 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-02> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-02> dct:title "TriG 1.2 - Annotation on triple with reified triple subject" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-02> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -351,7 +351,7 @@ _:b49 earl:result _:b50 .
 _:b50 a earl:TestResult .
 _:b50 earl:outcome earl:passed .
 _:b50 earl:info "passed" .
-_:b50 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b50 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-03> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-03> dct:title "TriG 1.2 - Annotation on triple with reified triple object" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval#trig12-reified-triples-annotation-03> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/eval/manifest.ttl> .
@@ -364,7 +364,7 @@ _:b51 earl:result _:b52 .
 _:b52 a earl:TestResult .
 _:b52 earl:outcome earl:passed .
 _:b52 earl:info "passed" .
-_:b52 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b52 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-1> dct:title "TriG 1.2 - subject reified triple" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -377,7 +377,7 @@ _:b53 earl:result _:b54 .
 _:b54 a earl:TestResult .
 _:b54 earl:outcome earl:passed .
 _:b54 earl:info "passed" .
-_:b54 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b54 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-2> dct:title "TriG 1.2 - object reified triple" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -390,7 +390,7 @@ _:b55 earl:result _:b56 .
 _:b56 a earl:TestResult .
 _:b56 earl:outcome earl:passed .
 _:b56 earl:info "passed" .
-_:b56 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b56 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-3> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-3> dct:title "TriG 1.2 - triple term object" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-3> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -403,7 +403,7 @@ _:b57 earl:result _:b58 .
 _:b58 a earl:TestResult .
 _:b58 earl:outcome earl:passed .
 _:b58 earl:info "passed" .
-_:b58 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b58 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-4> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-4> dct:title "TriG 1.2 - reified triple outside triple" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-4> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -416,7 +416,7 @@ _:b59 earl:result _:b60 .
 _:b60 a earl:TestResult .
 _:b60 earl:outcome earl:passed .
 _:b60 earl:info "passed" .
-_:b60 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b60 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-1> dct:title "TriG 1.2 - reified triple inside blankNodePropertyList" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -429,7 +429,7 @@ _:b61 earl:result _:b62 .
 _:b62 a earl:TestResult .
 _:b62 earl:outcome earl:passed .
 _:b62 earl:info "passed" .
-_:b62 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b62 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-2> dct:title "TriG 1.2 - reified triple inside collection" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -442,7 +442,7 @@ _:b63 earl:result _:b64 .
 _:b64 a earl:TestResult .
 _:b64 earl:outcome earl:passed .
 _:b64 earl:info "passed" .
-_:b64 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b64 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-3> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-3> dct:title "TriG 1.2 - reified triple with IRI identifier" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-3> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -455,7 +455,7 @@ _:b65 earl:result _:b66 .
 _:b66 a earl:TestResult .
 _:b66 earl:outcome earl:passed .
 _:b66 earl:info "passed" .
-_:b66 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b66 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-4> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-4> dct:title "TriG 1.2 - reified triple with blank node identifier" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-4> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -468,7 +468,7 @@ _:b67 earl:result _:b68 .
 _:b68 a earl:TestResult .
 _:b68 earl:outcome earl:passed .
 _:b68 earl:info "passed" .
-_:b68 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b68 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-1> dct:title "TriG 1.2 - nested quoted triple, subject position" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -481,7 +481,7 @@ _:b69 earl:result _:b70 .
 _:b70 a earl:TestResult .
 _:b70 earl:outcome earl:passed .
 _:b70 earl:info "passed" .
-_:b70 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b70 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-2> dct:title "TriG 1.2 - nested quoted triple, object position" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -494,7 +494,7 @@ _:b71 earl:result _:b72 .
 _:b72 a earl:TestResult .
 _:b72 earl:outcome earl:passed .
 _:b72 earl:info "passed" .
-_:b72 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b72 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-compound-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-compound-1> dct:title "TriG 1.2 - compound forms" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-compound-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -507,7 +507,7 @@ _:b73 earl:result _:b74 .
 _:b74 a earl:TestResult .
 _:b74 earl:outcome earl:passed .
 _:b74 earl:info "passed" .
-_:b74 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b74 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-1> dct:title "TriG 1.2 - blank node subject" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -520,7 +520,7 @@ _:b75 earl:result _:b76 .
 _:b76 a earl:TestResult .
 _:b76 earl:outcome earl:passed .
 _:b76 earl:info "passed" .
-_:b76 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b76 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-2> dct:title "TriG 1.2 - blank node object" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -533,7 +533,7 @@ _:b77 earl:result _:b78 .
 _:b78 a earl:TestResult .
 _:b78 earl:outcome earl:passed .
 _:b78 earl:info "passed" .
-_:b78 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b78 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-3> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-3> dct:title "TriG 1.2 - blank node" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-3> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -546,7 +546,7 @@ _:b79 earl:result _:b80 .
 _:b80 a earl:TestResult .
 _:b80 earl:outcome earl:passed .
 _:b80 earl:info "passed" .
-_:b80 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b80 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-1> dct:title "TriG 1.2 - bad - reified triple as predicate" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -559,7 +559,7 @@ _:b81 earl:result _:b82 .
 _:b82 a earl:TestResult .
 _:b82 earl:outcome earl:passed .
 _:b82 earl:info "passed" .
-_:b82 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b82 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-2> dct:title "TriG 1.2 - bad - literal in subject position of reified triple" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -572,7 +572,7 @@ _:b83 earl:result _:b84 .
 _:b84 a earl:TestResult .
 _:b84 earl:outcome earl:passed .
 _:b84 earl:info "passed" .
-_:b84 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b84 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-3> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-3> dct:title "TriG 1.2 - bad - blank node  as predicate in reified triple" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-3> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -585,7 +585,7 @@ _:b85 earl:result _:b86 .
 _:b86 a earl:TestResult .
 _:b86 earl:outcome earl:passed .
 _:b86 earl:info "passed" .
-_:b86 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b86 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-4> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-4> dct:title "TriG 1.2 - bad - incomplete reified triple" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-4> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -598,7 +598,7 @@ _:b87 earl:result _:b88 .
 _:b88 a earl:TestResult .
 _:b88 earl:outcome earl:passed .
 _:b88 earl:info "passed" .
-_:b88 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b88 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-5> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-5> dct:title "TriG 1.2 - bad - over-long reified triple" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-5> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -611,7 +611,7 @@ _:b89 earl:result _:b90 .
 _:b90 a earl:TestResult .
 _:b90 earl:outcome earl:passed .
 _:b90 earl:info "passed" .
-_:b90 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b90 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-6> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-6> dct:title "TriG 1.2 - bad - reified with list object" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-6> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -624,7 +624,7 @@ _:b91 earl:result _:b92 .
 _:b92 a earl:TestResult .
 _:b92 earl:outcome earl:passed .
 _:b92 earl:info "passed" .
-_:b92 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b92 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-7> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-7> dct:title "TriG 1.2 - bad - compound blank node expression" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-7> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -637,7 +637,7 @@ _:b93 earl:result _:b94 .
 _:b94 a earl:TestResult .
 _:b94 earl:outcome earl:passed .
 _:b94 earl:info "passed" .
-_:b94 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b94 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-1> dct:title "TriG 1.2 - Annotation form" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -650,7 +650,7 @@ _:b95 earl:result _:b96 .
 _:b96 a earl:TestResult .
 _:b96 earl:outcome earl:passed .
 _:b96 earl:info "passed" .
-_:b96 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b96 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-2> dct:title "TriG 1.2 - Annotation example" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -663,7 +663,7 @@ _:b97 earl:result _:b98 .
 _:b98 a earl:TestResult .
 _:b98 earl:outcome earl:passed .
 _:b98 earl:info "passed" .
-_:b98 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b98 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-3> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-3> dct:title "TriG 1.2 - Annotation predicateObjecetList" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-3> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -676,7 +676,7 @@ _:b99 earl:result _:b100 .
 _:b100 a earl:TestResult .
 _:b100 earl:outcome earl:passed .
 _:b100 earl:info "passed" .
-_:b100 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b100 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-4> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-4> dct:title "TriG 1.2 - Annotation followed by predicate/object" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-4> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -689,7 +689,7 @@ _:b101 earl:result _:b102 .
 _:b102 a earl:TestResult .
 _:b102 earl:outcome earl:passed .
 _:b102 earl:info "passed" .
-_:b102 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b102 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-5> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-5> dct:title "TriG 1.2 - Reifier without annotation block" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-5> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -702,7 +702,7 @@ _:b103 earl:result _:b104 .
 _:b104 a earl:TestResult .
 _:b104 earl:outcome earl:passed .
 _:b104 earl:info "passed" .
-_:b104 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b104 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-6> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-6> dct:title "TriG 1.2 - Empty reifier without annotation block" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-6> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -715,7 +715,7 @@ _:b105 earl:result _:b106 .
 _:b106 a earl:TestResult .
 _:b106 earl:outcome earl:passed .
 _:b106 earl:info "passed" .
-_:b106 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b106 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-7> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-7> dct:title "TriG 1.2 - Reifier with annotation block" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-7> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -728,7 +728,7 @@ _:b107 earl:result _:b108 .
 _:b108 a earl:TestResult .
 _:b108 earl:outcome earl:passed .
 _:b108 earl:info "passed" .
-_:b108 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b108 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-8> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-8> dct:title "TriG 1.2 - Empty reifier with annotation block" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-8> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -741,7 +741,7 @@ _:b109 earl:result _:b110 .
 _:b110 a earl:TestResult .
 _:b110 earl:outcome earl:passed .
 _:b110 earl:info "passed" .
-_:b110 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b110 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-1> dct:title "TriG 1.2 - bad - empty annotation" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -754,7 +754,7 @@ _:b111 earl:result _:b112 .
 _:b112 a earl:TestResult .
 _:b112 earl:outcome earl:passed .
 _:b112 earl:info "passed" .
-_:b112 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b112 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-2> dct:title "TriG 1.2 - bad - triple as annotation" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -767,7 +767,7 @@ _:b113 earl:result _:b114 .
 _:b114 a earl:TestResult .
 _:b114 earl:outcome earl:passed .
 _:b114 earl:info "passed" .
-_:b114 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b114 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-1> dct:title "base direction ltr" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -780,7 +780,7 @@ _:b115 earl:result _:b116 .
 _:b116 a earl:TestResult .
 _:b116 earl:outcome earl:passed .
 _:b116 earl:info "passed" .
-_:b116 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b116 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-2> dct:title "base direction ltr" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -793,7 +793,7 @@ _:b117 earl:result _:b118 .
 _:b118 a earl:TestResult .
 _:b118 earl:outcome earl:passed .
 _:b118 earl:info "passed" .
-_:b118 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b118 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-1> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-1> dct:title "undefined base direction" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-1> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -806,7 +806,7 @@ _:b119 earl:result _:b120 .
 _:b120 a earl:TestResult .
 _:b120 earl:outcome earl:passed .
 _:b120 earl:info "passed" .
-_:b120 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b120 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-2> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-2> dct:title "upper case LTR" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-2> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -819,7 +819,7 @@ _:b121 earl:result _:b122 .
 _:b122 a earl:TestResult .
 _:b122 earl:outcome earl:passed .
 _:b122 earl:info "passed" .
-_:b122 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b122 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3> dct:title "TriG 1.2 - Bad - literal with missing language tag" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -832,7 +832,7 @@ _:b123 earl:result _:b124 .
 _:b124 a earl:TestResult .
 _:b124 earl:outcome earl:passed .
 _:b124 earl:info "passed" .
-_:b124 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b124 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4> dct:title "TriG 1.2 - Bad - literal with bad language tag" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -845,7 +845,7 @@ _:b125 earl:result _:b126 .
 _:b126 a earl:TestResult .
 _:b126 earl:outcome earl:passed .
 _:b126 earl:info "passed" .
-_:b126 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b126 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5> a earl:TestCase .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5> dct:title "TriG 1.2 - Bad - literal with missing language tag and direction" .
 <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5> dct:isPartOf <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/manifest.ttl> .
@@ -858,4 +858,4 @@ _:b127 earl:result _:b128 .
 _:b128 a earl:TestResult .
 _:b128 earl:outcome earl:passed .
 _:b128 earl:info "passed" .
-_:b128 dct:date "2026-12-01T12:06:19.120Z"^^xsd:dateTime .
+_:b128 dct:date "2026-12-19T13:25:08.592Z"^^xsd:dateTime .
