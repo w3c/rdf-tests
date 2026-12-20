@@ -135,7 +135,7 @@
       "name": "earl-report-0.9.1",
       "doap:created": {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-17"
+        "@value": "2026-12-20"
       },
       "revision": "0.9.1"
     },
@@ -156,7 +156,7 @@
         "TestSubject",
         "Software"
       ],
-      "name": "eyemind 0.9.40",
+      "name": "eyemind 1.0.18",
       "developer": [
         {
           "@id": "https://github.com/josd",
@@ -177,11 +177,11 @@
         }
       ],
       "homepage": "https://eyereasoner.github.io/eyemind/",
-      "doap:description": "eyemind, a dependency-free reasoner for Logic Script in JavaScript, with forward and backward reasoning and checkable proofs, which interoperates with RDF 1.2, Notation3, SPARQL 1.2, SPARQL 1.2 RL and SHACL 1.2. Run against the W3C SPARQL 1.0, 1.1 and 1.2 query test suites at https://github.com/w3c/rdf-tests commit 3cbb83bd6d325bcddb1e2496037adb770a9cd769 with npm test. An untested case uses what eyemind does not implement.",
+      "doap:description": "eyemind, a dependency-free Logic Script (LS) reasoner in JavaScript with checkable proofs. It reads LS, Logical English (LE), Prolog, Notation3 (N3), SPARQL RL (SRL), Logic Script in JSON-LD, SPARQL and SHACL, and reads and writes RDF as Turtle, TriG, N-Triples, N-Quads, RDF/XML, JSON-LD and Jelly. Run against the W3C SPARQL 1.0, 1.1 and 1.2 query and update test suites at https://github.com/w3c/rdf-tests commit ab6f47a1c81b1259d579233ec8be4afd35842e33 with npm test. An untested case uses what eyemind does not implement.",
       "language": "JavaScript",
       "release": {
         "@id": "_:b1141",
-        "revision": "0.9.40"
+        "revision": "1.0.18"
       }
     },
     {
@@ -3769,12 +3769,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-negative/manifest#syntax-update-anonreifier-01",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1639",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b749",
@@ -3818,12 +3820,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-negative/manifest#syntax-update-anonreifier-02",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1641",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b751",
@@ -9338,12 +9342,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-anonreifier-01",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1643",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b967",
@@ -9387,12 +9393,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-anonreifier-02",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1645",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b969",
@@ -9436,12 +9444,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-anonreifier-03",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1647",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b971",
@@ -9485,12 +9495,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-anonreifier-04",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1649",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b973",
@@ -9534,12 +9546,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-anonreifier-05",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1651",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b975",
@@ -9583,12 +9597,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-anonreifier-06",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1653",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b977",
@@ -9632,12 +9648,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-reifier-01",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1655",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b979",
@@ -9681,12 +9699,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-reifier-02",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1657",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b981",
@@ -9730,12 +9750,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-reifier-03",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1659",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b983",
@@ -9779,12 +9801,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-reifier-04",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1661",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b985",
@@ -9828,12 +9852,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-reifier-05",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1663",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b987",
@@ -9877,12 +9903,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-reifier-06",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1665",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b989",
@@ -9926,12 +9954,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-reifier-07",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1667",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b991",
@@ -9975,12 +10005,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-reifier-08",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1669",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b993",
@@ -10024,12 +10056,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-tripleterm-01",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1671",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b995",
@@ -10073,12 +10107,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-tripleterm-03",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1673",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b997",
@@ -10122,12 +10158,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-tripleterm-04",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1675",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b999",
@@ -10171,12 +10209,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest#update-tripleterm-05",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1677",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b1001",
@@ -12528,12 +12568,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-1",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1679",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b1079",
@@ -12591,12 +12633,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-2",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1681",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b1081",
@@ -12654,12 +12698,14 @@
               "@type": "Assertion",
               "subject": "https://github.com/eyereasoner/eyemind",
               "test": "https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-3",
+              "assertedBy": "https://github.com/josd",
+              "mode": "earl:automatic",
               "result": {
                 "@id": "_:b1683",
                 "@type": "TestResult",
-                "outcome": "earl:untested"
-              },
-              "assertedBy": null
+                "outcome": "earl:passed",
+                "info": "passed"
+              }
             },
             {
               "@id": "_:b1083",
