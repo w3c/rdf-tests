@@ -104,27 +104,140 @@
   "mf:specVersion": {
     "@id": "http://www.w3.org/ns/sparql#version-1.1"
   },
+  "comment": "\n        This manifest encodes tests for the SPARQL Service Description.\n        Each test record has one ht:Requests that must be run in order to\n        produce the Service Description RDF response.\n        \n        Each `ht:Request` in these tests includes a `mf:followLinkTypeRedirect`\n        property value of `\"service-desc\"`. This indicates that if the response\n        contains a Link header [RFC8288] with relation type \"service-desc\", the\n        a GET request to the URL in the Link header value should be made, and\n        the corresponding response should be used instead of the response to\n        the initial `ht:Request`.\n        \n        Expected results are encoded in the ht:Response using one of these terms:\n        \n        * `mf:expectedFormat` - Expected serialization format of the results.\n              In these Service Description tests, the expected format is always\n              `\"RDF\"`\n        * `mf:expectedSPARQLMatch` - A SPARQL ASK query that is expected to\n              return `true` when run against the response's RDF content.\n        * `mf:expectedSchemaConformance` - A schema to which the response's\n              RDF content must conform. In practice, this test has some obvious\n              limits to what is testable, as the Service Description schema\n              is RDFS-based, and so cannot identify many inconsistencies.\n              The details of how conformance is tested here is left to\n              implementations.\n\n        Each request has a `ht:connectionAuthority` of `www.example` and an\n        `ht:absolutePath` value of `/sparql`. A program using this manifest\n        data to run the tests must replace these values with whatever authority\n        and path is appropriate for the endpoint being tested. Similarly,\n        the endpoint URL `http://www.example/sparql` appears in the\n        `mf:expectedSPARQLMatch` query, and it must also be replaced with the\n        appropriate endpoint being tested.\n    ",
   "entries": [
     {
       "@id": "http://www.w3.org/2009/sparql/docs/tests/data-sparql11/service-description/manifest#has-endpoint-triple",
       "@type": "mf:ServiceDescriptionTest",
       "name": "Service description contains a matching sd:endpoint triple",
       "approval": "dawgt:Approved",
-      "approvedBy": "http://www.w3.org/2009/sparql/meeting/2012-07-31#resolution_2"
+      "approvedBy": "http://www.w3.org/2009/sparql/meeting/2012-07-31#resolution_2",
+      "action": {
+        "@type": "http://www.w3.org/2011/http#Connection",
+        "http://www.w3.org/2011/http#connectionAuthority": "www.example",
+        "http://www.w3.org/2011/http#requests": {
+          "@list": [
+            {
+              "@type": "http://www.w3.org/2011/http#Request",
+              "mf:followLinkTypeRedirect": "service-desc",
+              "http://www.w3.org/2011/http#absolutePath": "/sparql",
+              "http://www.w3.org/2011/http#headers": {
+                "@list": [
+                  {
+                    "@type": "http://www.w3.org/2011/http#RequestHeader",
+                    "http://www.w3.org/2011/http#fieldName": "accept",
+                    "http://www.w3.org/2011/http#fieldValue": "text/turtle"
+                  }
+                ]
+              },
+              "http://www.w3.org/2011/http#httpVersion": "1.1",
+              "http://www.w3.org/2011/http#methodName": "GET",
+              "http://www.w3.org/2011/http#resp": {
+                "@type": "http://www.w3.org/2011/http#Response",
+                "mf:expectedFormat": "RDF",
+                "mf:expectedSPARQLMatch": "\n                            PREFIX sd: <http://www.w3.org/ns/sparql-service-description#>\n                            ASK { ?endpoint sd:endpoint <http://www.example/sparql> }\n                        ",
+                "mf:expectedStatusClass": [
+                  {
+                    "@id": "http://www.w3.org/2011/http-statusCodes#StatusCode2xx"
+                  },
+                  {
+                    "@id": "http://www.w3.org/2011/http-statusCodes#StatusCode3xx"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "@id": "http://www.w3.org/2009/sparql/docs/tests/data-sparql11/service-description/manifest#returns-rdf",
       "@type": "mf:ServiceDescriptionTest",
       "name": "GET on endpoint returns RDF",
       "approval": "dawgt:Approved",
-      "approvedBy": "http://www.w3.org/2009/sparql/meeting/2012-07-31#resolution_2"
+      "approvedBy": "http://www.w3.org/2009/sparql/meeting/2012-07-31#resolution_2",
+      "action": {
+        "@type": "http://www.w3.org/2011/http#Connection",
+        "http://www.w3.org/2011/http#connectionAuthority": "www.example",
+        "http://www.w3.org/2011/http#requests": {
+          "@list": [
+            {
+              "@type": "http://www.w3.org/2011/http#Request",
+              "mf:followLinkTypeRedirect": "service-desc",
+              "http://www.w3.org/2011/http#absolutePath": "/sparql",
+              "http://www.w3.org/2011/http#headers": {
+                "@list": [
+                  {
+                    "@type": "http://www.w3.org/2011/http#RequestHeader",
+                    "http://www.w3.org/2011/http#fieldName": "accept",
+                    "http://www.w3.org/2011/http#fieldValue": "text/turtle"
+                  }
+                ]
+              },
+              "http://www.w3.org/2011/http#httpVersion": "1.1",
+              "http://www.w3.org/2011/http#methodName": "GET",
+              "http://www.w3.org/2011/http#resp": {
+                "@type": "http://www.w3.org/2011/http#Response",
+                "mf:expectedFormat": "RDF",
+                "mf:expectedStatusClass": [
+                  {
+                    "@id": "http://www.w3.org/2011/http-statusCodes#StatusCode2xx"
+                  },
+                  {
+                    "@id": "http://www.w3.org/2011/http-statusCodes#StatusCode3xx"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "@id": "http://www.w3.org/2009/sparql/docs/tests/data-sparql11/service-description/manifest#conforms-to-schema",
       "@type": "mf:ServiceDescriptionTest",
       "name": "Service description conforms to schema",
       "approval": "dawgt:Approved",
-      "approvedBy": "http://www.w3.org/2009/sparql/meeting/2012-07-31#resolution_2"
+      "approvedBy": "http://www.w3.org/2009/sparql/meeting/2012-07-31#resolution_2",
+      "action": {
+        "@type": "http://www.w3.org/2011/http#Connection",
+        "http://www.w3.org/2011/http#connectionAuthority": "www.example",
+        "http://www.w3.org/2011/http#requests": {
+          "@list": [
+            {
+              "@type": "http://www.w3.org/2011/http#Request",
+              "mf:followLinkTypeRedirect": "service-desc",
+              "http://www.w3.org/2011/http#absolutePath": "/sparql",
+              "http://www.w3.org/2011/http#headers": {
+                "@list": [
+                  {
+                    "@type": "http://www.w3.org/2011/http#RequestHeader",
+                    "http://www.w3.org/2011/http#fieldName": "accept",
+                    "http://www.w3.org/2011/http#fieldValue": "text/turtle"
+                  }
+                ]
+              },
+              "http://www.w3.org/2011/http#httpVersion": "1.1",
+              "http://www.w3.org/2011/http#methodName": "GET",
+              "http://www.w3.org/2011/http#resp": {
+                "@type": "http://www.w3.org/2011/http#Response",
+                "mf:expectedFormat": "RDF",
+                "mf:expectedSchemaConformance": {
+                  "@id": "http://www.w3.org/ns/sparql-service-description#"
+                },
+                "mf:expectedStatusClass": [
+                  {
+                    "@id": "http://www.w3.org/2011/http-statusCodes#StatusCode2xx"
+                  },
+                  {
+                    "@id": "http://www.w3.org/2011/http-statusCodes#StatusCode3xx"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
     }
   ]
 }
