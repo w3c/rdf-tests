@@ -41,6 +41,15 @@
         :pattern-10
         :pattern-11
 
+        :path-1
+        :path-2
+        :path-3
+        :path-4
+        :path-5
+        :path-6
+        :path-7
+        :path-8
+
         :construct-1
         :construct-2
         :construct-3
@@ -272,6 +281,72 @@
         [ qt:query  <pattern-11.rq> ;
           qt:data   <data-10.ttl> ] ;
     mf:result  <pattern-11.srj>
+    .
+
+## Property paths
+
+:path-1 rdf:type mf:QueryEvaluationTest ;
+    mf:name    "Triple terms - Property path - Sequence path ending in a triple term" ;
+    mf:action
+        [ qt:query  <path-01.rq> ;
+          qt:data   <data-path.ttl> ] ;
+    mf:result  <path-01.srj>
+    .
+
+:path-2 rdf:type mf:QueryEvaluationTest ;
+    mf:name    "Triple terms - Property path - Triple term as object of a one-or-more path" ;
+    mf:action
+        [ qt:query  <path-02.rq> ;
+          qt:data   <data-path.ttl> ] ;
+    mf:result  <path-02.srj>
+    .
+
+:path-3 rdf:type mf:QueryEvaluationTest ;
+    mf:name    "Triple terms - Property path - Triple term pattern with variables as object of a one-or-more path" ;
+    mf:action
+        [ qt:query  <path-03.rq> ;
+          qt:data   <data-path.ttl> ] ;
+    mf:result  <path-03.srj>
+    .
+
+:path-4 rdf:type mf:QueryEvaluationTest ;
+    mf:name    "Triple terms - Property path - No traversal into triple terms" ;
+    mf:action
+        [ qt:query  <path-04.rq> ;
+          qt:data   <data-path.ttl> ] ;
+    mf:result  <path-04.srj>
+    .
+
+:path-5 rdf:type mf:QueryEvaluationTest ;
+    mf:name    "Triple terms - Property path - Zero-or-one path with variable endpoints" ;
+    mf:action
+        [ qt:query  <path-05.rq> ;
+          qt:data   <data-path.ttl> ] ;
+    mf:result  <path-05.srj>
+    .
+
+:path-6 rdf:type mf:QueryEvaluationTest ;
+    mf:name    "Triple terms - Property path - Zero-or-more path with a triple term as subject" ;
+    mf:action
+        [ qt:query  <path-06.rq> ;
+          qt:data   <data-path.ttl> ] ;
+    mf:result  <path-06.srj>
+    .
+
+:path-7 rdf:type mf:QueryEvaluationTest ;
+    mf:name    "Triple terms - Property path - Inverse path with a triple term as subject" ;
+    mf:action
+        [ qt:query  <path-07.rq> ;
+          qt:data   <data-path.ttl> ] ;
+    mf:result  <path-07.srj>
+    .
+
+:path-8 rdf:type mf:QueryEvaluationTest ;
+    mf:name    "Triple terms - Property path - Reified triple as subject of a one-or-more path" ;
+    mf:action
+        [ qt:query  <path-08.rq> ;
+          qt:data   <data-path.ttl> ] ;
+    mf:result  <path-08.srj>
     .
 
 ## CONSTRUCT
